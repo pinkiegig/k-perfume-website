@@ -1,1513 +1,343 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
-<title>GULAVA — Luxury Inspired Perfumes | Rs. 2,499</title>
-<meta name="description" content="Gulava luxury inspired perfumes. 50ml, Rs. 2,499. Cash on Delivery, free tester with every order, free shipping over Rs. 3,000.">
+<title>GULAVA — Khushbu jo yaad rahe | Luxury Perfumes Rs. 2,499</title>
+<meta name="description" content="Gulava luxury inspired perfumes Pakistan. 13 scents, 50ml Rs. 2,499, 100ml Rs. 4,500, free 2ml tester, Cash on Delivery. WhatsApp par order karain.">
+<link rel="icon" href="assets/gulava-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --black:#0a0607; --coal:#140b0d; --panel:#1a0e11; --line:rgba(201,162,39,.28);
-  --gold:#c9a227; --gold2:#e8c96a; --rose:#8e1f38; --rose2:#5e1224;
-  --cream:#f3e9d2; --muted:#c9b8a3; --dim:#9a8874;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:104px;overflow-x:clip}
-body{background:var(--black);color:var(--cream);font-family:'Poppins',system-ui,sans-serif;font-weight:400;line-height:1.6;padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 94px);overflow-x:clip;-webkit-tap-highlight-color:transparent}
-@media(min-width:861px){body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer;min-height:44px}
-a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.serif{font-family:'Playfair Display',Georgia,serif}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+:root{--black:#0B0B0D;--black2:#131114;--gold:#C9A24B;--gold2:#E8C97A;--gold3:#F6E2A8;--rose:#7A1F2B;--rose2:#A52A3A;--cream:#F6EFE6;--muted:#B8AC9C;--line:rgba(201,162,75,.32)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:'Jost',sans-serif;font-weight:300;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;text-transform:uppercase;letter-spacing:.2em}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.42em;font-size:.68rem;font-weight:500;text-align:center}
+.rule{width:84px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);margin:18px auto}
+section{padding:88px 0}.sec-head{text-align:center;margin-bottom:50px}
+.sec-head h2{font-size:clamp(1.9rem,5vw,3rem);margin-top:14px}
+.sec-head p{color:var(--muted);max-width:600px;margin:14px auto 0}
+nav{position:fixed;inset:0 0 auto;z-index:60;background:rgba(11,11,13,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1200px;margin:0 auto;padding:0 22px;height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.55rem;letter-spacing:.34em;color:var(--gold2);padding-left:.34em}
+.nav-links{display:flex;gap:30px;font-size:.76rem;text-transform:uppercase;letter-spacing:.22em}
+.nav-links a{padding:12px 2px;opacity:.88;transition:color .25s}.nav-links a:hover{color:var(--gold2);opacity:1}
+.bag-btn{background:none;border:1px solid var(--line);color:var(--cream);padding:0 18px;border-radius:999px;font-size:.76rem;text-transform:uppercase;letter-spacing:.18em;display:flex;align-items:center;gap:8px;transition:.25s}
+.bag-btn:hover{border-color:var(--gold2);color:var(--gold2);box-shadow:0 0 18px rgba(201,162,75,.35)}
+.bag-count{background:var(--rose);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.72rem;padding:0 5px}
+@media(max-width:820px){.nav-links{display:none}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:0}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 46% at 50% 62%,rgba(201,162,75,.20),transparent 65%),linear-gradient(180deg,rgba(11,11,13,.55),rgba(11,11,13,.22) 30%,rgba(11,11,13,.72) 58%,rgba(11,11,13,.97) 88%,var(--black))}
+.hero-in{position:relative;z-index:2;width:100%;text-align:center;padding:120px 22px 60px}
+.hero .tag{font-family:'Cormorant Garamond',serif;font-style:italic;text-transform:none;letter-spacing:.05em;font-size:clamp(2rem,6vw,3.4rem)}
+.hero p.sub{color:var(--muted);max-width:560px;margin:16px auto 12px}
+.hero .price-line{color:var(--gold2);letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 36px;border-radius:999px;font-size:.79rem;text-transform:uppercase;letter-spacing:.24em;font-weight:500;border:1px solid var(--gold);transition:.28s;min-height:50px}
+.btn-gold{background:linear-gradient(135deg,var(--gold3),var(--gold2) 45%,var(--gold));color:#1a1405}
+.btn-gold:hover{filter:brightness(1.12);box-shadow:0 10px 34px rgba(201,162,75,.5);transform:translateY(-2px)}
+.btn-ghost{background:rgba(11,11,13,.35);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold2);color:var(--gold2);box-shadow:0 0 24px rgba(201,162,75,.35)}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.trust{border-block:1px solid var(--line);background:linear-gradient(90deg,#170d10,var(--black2),#170d10);padding:18px 0}
+.trust-in{display:flex;gap:18px 44px;justify-content:center;flex-wrap:wrap;text-align:center;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.trust b{color:var(--gold2);font-weight:500}
+.strip{border-bottom:1px solid var(--line);padding:15px 0;overflow:hidden;background:var(--black2)}
+.strip-in{display:flex;gap:56px;white-space:nowrap;width:max-content;animation:slide 32s linear infinite;font-family:'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.34em;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:42px}
+.chip{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:0 24px;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;transition:.25s}
+.chip:hover{border-color:var(--gold2);color:var(--gold2);box-shadow:0 0 16px rgba(201,162,75,.3)}
+.chip.on{background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:var(--gold);color:#1a1405;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:28px}
+/* ===== golden border listing, hover golden radiance (pehli wali ki pehchan) ===== */
+.card{position:relative;background:linear-gradient(180deg,#171215,#100d10);border:1px solid rgba(201,162,75,.45);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .35s,transform .35s,box-shadow .35s;cursor:pointer}
+.card::before{content:"";position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(160deg,rgba(246,226,168,.0),rgba(232,201,122,.85),rgba(122,31,43,.5),rgba(232,201,122,.85));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none;z-index:3}
+.card:hover,.card:focus-within{border-color:var(--gold2);transform:translateY(-7px);box-shadow:0 22px 55px rgba(0,0,0,.65),0 0 0 1px rgba(232,201,122,.55),0 0 42px rgba(201,162,75,.48),0 0 90px rgba(165,42,58,.28)}
+.card:hover::before{opacity:1}
+.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0e0a0c}
+.card .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 42%,rgba(232,201,122,.34),transparent 68%);opacity:0;transition:opacity .45s}
+.card:hover .ph::after{opacity:1}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .45s}
+.card:hover .ph img{transform:scale(1.08);filter:brightness(1.12) saturate(1.08)}
+.shine{position:absolute;top:0;bottom:0;width:55%;left:-70%;background:linear-gradient(100deg,transparent,rgba(246,226,168,.28),transparent);transform:skewX(-18deg);transition:left .8s ease;z-index:2;pointer-events:none}
+.card:hover .shine{left:120%}
+.badge{position:absolute;top:14px;left:14px;z-index:4;background:var(--rose);color:#fff;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1px solid rgba(246,226,168,.5)}
+.badge.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;font-weight:600}
+.card .bd{padding:20px 20px 22px;display:flex;flex-direction:column;gap:5px;flex:1;position:relative;z-index:2}
+.card .cat{color:var(--gold);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase}
+.card h3{font-size:1.28rem;letter-spacing:.14em;transition:color .3s}
+.card:hover h3{color:var(--gold3)}
+.card .insp{color:var(--muted);font-size:.84rem;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1rem}
+.card .meta{color:var(--muted);font-size:.84rem;flex:1}
+.sizes{display:flex;gap:8px;margin-top:12px}
+.size{flex:1;padding:6px 4px;line-height:1.35;background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;font-size:.78rem;letter-spacing:.08em;transition:.25s;min-height:44px}
+.size:hover{border-color:var(--gold2);color:var(--gold2)}
+.size.on{background:rgba(201,162,75,.16);border-color:var(--gold2);color:var(--gold3);box-shadow:0 0 14px rgba(201,162,75,.3) inset}
+.card .price{color:var(--gold2);font-size:1.06rem;letter-spacing:.06em;margin-top:12px;font-weight:500}
+.card .price small{color:var(--muted);font-size:.78rem;font-weight:300;display:block;margin-top:2px}
+.card .row{display:flex;gap:10px;margin-top:12px}
+.add{flex:1;background:none;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;font-size:.73rem;text-transform:uppercase;letter-spacing:.18em;font-weight:500;transition:.3s}
+.add:hover{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;box-shadow:0 8px 26px rgba(201,162,75,.5)}
+.add.added{background:var(--rose);border-color:var(--rose2);color:#fff}
+.wa-mini{width:50px;flex:none;border:1px solid rgba(31,168,85,.6);color:#4ade80;border-radius:999px;display:grid;place-items:center;font-size:.7rem;letter-spacing:.05em;transition:.3s;min-height:44px}
+.wa-mini:hover{background:#1FA855;color:#fff;box-shadow:0 8px 24px rgba(31,168,85,.45)}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:14px}.card .bd{padding:14px}.card h3{font-size:1rem}.card .meta{display:none}section{padding:62px 0}.size{font-size:.7rem;padding:0 2px}}
+.story{background:linear-gradient(180deg,var(--black),#170d10 55%,var(--black))}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story-grid img{border-radius:20px;border:1px solid var(--line);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 44px rgba(201,162,75,.18)}
+.story-txt .eyebrow{text-align:left}.story-txt h2{font-size:clamp(1.9rem,4.6vw,2.8rem);margin:14px 0 20px;line-height:1.2}
+.story-txt p{color:var(--muted);margin-bottom:16px}.story-txt p b{color:var(--cream);font-weight:500}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stat b{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold2);display:block;line-height:1}
+.stat span{font-size:.7rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
+@media(max-width:820px){.story-grid{grid-template-columns:1fr;gap:34px}}
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.vid{border:1px solid rgba(201,162,75,.45);border-radius:18px;overflow:hidden;background:var(--black2);transition:.35s}
+.vid:hover{border-color:var(--gold2);box-shadow:0 0 36px rgba(201,162,75,.45);transform:translateY(-5px)}
+.vid video{width:100%;aspect-ratio:4/5;object-fit:cover;background:#000}
+.vid p{padding:14px 18px;font-family:'Cormorant Garamond',serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.note{border:1px solid rgba(201,162,75,.4);border-radius:18px;padding:36px 28px;text-align:center;background:var(--black2);transition:.35s}
+.note:hover{border-color:var(--gold2);box-shadow:0 0 34px rgba(201,162,75,.4);transform:translateY(-5px)}
+.note .num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose2);letter-spacing:.2em}
+.note h3{font-size:1.35rem;margin:12px 0 10px}.note p{color:var(--muted);font-size:.94rem}
+@media(max-width:820px){.notes-grid{grid-template-columns:1fr}}
+.gift{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line)}
+.gift img{width:100%;height:520px;object-fit:cover}
+.gift .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,13,.94) 42%,rgba(11,11,13,.4));display:flex;flex-direction:column;justify-content:center;padding:44px}
+.gift h2{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.2;margin:12px 0 14px}
+.gift p{color:var(--muted);margin-bottom:26px;max-width:440px}.gift .eyebrow{text-align:left}
+@media(max-width:640px){.gift img{height:470px}.gift .ov{padding:28px;background:linear-gradient(180deg,rgba(11,11,13,.5),rgba(11,11,13,.93))}}
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq details{border:1px solid rgba(201,162,75,.4);border-radius:16px;background:var(--black2);padding:6px 24px;transition:.3s}
+.faq details:hover,.faq details[open]{border-color:var(--gold2);box-shadow:0 0 26px rgba(201,162,75,.3)}
+.faq summary{cursor:pointer;padding:16px 0;font-family:'Cormorant Garamond',serif;font-size:1.2rem;letter-spacing:.08em;color:var(--gold2);list-style:none}
+.faq p{color:var(--muted);padding-bottom:20px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.post{border:1px solid rgba(201,162,75,.4);border-radius:18px;padding:28px;background:var(--black2);transition:.35s;cursor:pointer;text-align:left;color:var(--cream);width:100%}
+.post:hover{border-color:var(--gold2);box-shadow:0 0 34px rgba(201,162,75,.4);transform:translateY(-5px)}
+.post .cat{color:var(--gold);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase}
+.post h3{font-size:1.3rem;letter-spacing:.06em;text-transform:none;margin:10px 0}
+.post p{color:var(--muted);font-size:.92rem}
+.order{text-align:center}.order h2{font-size:clamp(1.9rem,5vw,3rem);margin:14px 0 16px}
+.order p{color:var(--muted);max-width:540px;margin:0 auto 32px}
+.wa{background:#1FA855;border-color:#1FA855;color:#fff}.wa:hover{filter:brightness(1.1);box-shadow:0 10px 30px rgba(31,168,85,.45)}
+.steps{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:46px}
+.step{border:1px solid rgba(201,162,75,.4);border-radius:16px;padding:24px 26px;flex:1;min-width:210px;max-width:320px;background:var(--black2);text-align:left;transition:.3s}
+.step:hover{border-color:var(--gold2);box-shadow:0 0 28px rgba(201,162,75,.35)}
+.step b{color:var(--gold2);font-family:'Cormorant Garamond',serif;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:6px}
+.step span{color:var(--muted);font-size:.92rem}
+footer{border-top:1px solid var(--line);padding:56px 0 40px;text-align:center;background:var(--black2)}
+footer .logo{font-size:2rem}footer .ftag{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted);margin:8px 0 24px;font-size:1.1rem}
+footer .flinks{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-size:.74rem;text-transform:uppercase;letter-spacing:.22em;margin-bottom:28px}
+footer .flinks a{padding:10px 2px;color:var(--muted)}footer .flinks a:hover{color:var(--gold2)}
+footer small{color:#8d8071;font-size:.82rem}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:70;opacity:0;pointer-events:none;transition:.3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{visibility:hidden;position:fixed;top:0;right:0;height:100dvh;width:min(410px,94vw);background:#151215;border-left:1px solid var(--gold);z-index:80;transform:translateX(105%);transition:transform .35s;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(201,162,75,.2)}
+.drawer.on{transform:none;visibility:visible}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.drawer header h3{font-size:1.2rem}
+.x{background:none;border:1px solid var(--line);color:var(--cream);width:44px;border-radius:999px;font-size:1.1rem}
+.x:hover{border-color:var(--gold2);color:var(--gold2)}
+.bag-items{flex:1;overflow:auto;padding:18px 22px;display:flex;flex-direction:column;gap:16px}
+.bag-item{display:flex;gap:14px;align-items:center}
+.bag-item img{width:56px;height:70px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.bag-item .nm{flex:1}.bag-item .nm b{font-family:'Cormorant Garamond',serif;letter-spacing:.1em;text-transform:uppercase;font-weight:500;display:block}
+.bag-item .nm span{color:var(--muted);font-size:.84rem}
+.qty{display:flex;align-items:center;gap:6px}.qty button{width:38px;background:none;border:1px solid var(--line);color:var(--cream);border-radius:999px}
+.empty{color:var(--muted);text-align:center;padding:48px 10px}
+.drawer .dfoot{border-top:1px solid var(--line);padding:20px 22px}
+.drawer .dfoot p{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.drawer .dfoot .total{color:var(--gold2);font-size:1.15rem;margin-bottom:14px}
+.drawer .btn{width:100%}
+.modal{position:fixed;inset:0;z-index:85;display:none;place-items:center;padding:18px;background:rgba(0,0,0,.72)}
+.modal.on{display:grid}
+.modal-box{background:#151013;border:1px solid var(--gold);border-radius:22px;max-width:860px;width:100%;max-height:92dvh;overflow:auto;box-shadow:0 30px 90px rgba(201,162,75,.35)}
+.modal-grid{display:grid;grid-template-columns:1fr 1.1fr}
+.modal-grid img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.modal-txt{padding:32px}.modal-txt h3{font-size:1.9rem;color:var(--gold3)}
+.modal-txt .insp{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted);font-size:1.1rem;margin:4px 0 14px}
+.modal-txt p{color:var(--muted);margin-bottom:14px}
+.note-line{border-top:1px dashed rgba(201,162,75,.3);padding:11px 0;color:var(--muted);font-size:.94rem}
+.note-line b{color:var(--gold2);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem;display:block}
+.modal-x{position:sticky;top:0;float:right;margin:14px}
+@media(max-width:700px){.modal-grid{grid-template-columns:1fr}.modal-grid img{min-height:300px;max-height:340px}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);background:var(--rose);border:1px solid var(--gold2);color:#fff;padding:14px 28px;border-radius:999px;z-index:95;transition:transform .35s;box-shadow:0 14px 44px rgba(201,162,75,.4);max-width:92vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.strip-in{animation:none}*{transition:none!important}}
+</style></head><body>
+<nav><div class="nav-in"><a class="logo" href="#top">GULAVA</a>
+<div class="nav-links"><a href="#collection">Collection</a><a href="#story">Kahani</a><a href="#videos">Videos</a><a href="#faq">Sawal</a><a href="#blog">Blog</a><a href="#order">Order</a></div>
+<button class="bag-btn" id="openBag" aria-label="Bag kholain">Bag <span class="bag-count" id="bagCount">0</span></button></div></nav>
 
-/* announcement */
-.announce{background:linear-gradient(90deg,var(--rose2),var(--rose),var(--rose2));color:#ffe9c9;text-align:center;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;font-weight:500}
-.announce b{color:var(--gold2)}
+<header class="hero" id="top">
+<img class="bg" src="assets/bottle-red-oval.webp" alt="Gulava deep rose perfume bottle gulab ki pankhudiyon ke saath">
+<div class="hero-in"><div class="eyebrow">Luxury Perfume &middot; Pakistan</div>
+<h1 class="tag" style="margin-top:16px">Khushbu jo yaad rahe</h1>
+<p class="sub">Gulab ki gehrai, sunehri shaan. Terah scents — har bottle ek kahani, jo pehne woh yaad rahe.</p>
+<div class="price-line">50ml Rs. 2,499 &middot; 100ml Rs. 4,500 &middot; Free 2ml Tester</div>
+<div class="hero-cta"><a class="btn btn-gold" href="#collection">Collection Dekhain</a><a class="btn btn-ghost" href="#story">Hamari Kahani</a></div>
+</div></header>
 
-/* header */
-header{position:sticky;top:0;z-index:60;background:rgba(10,6,7,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.head{display:flex;align-items:center;justify-content:space-between;gap:16px;height:88px}
-.logo{display:flex;align-items:center;padding:4px 0}
-.logo img{height:76px;width:auto}
-nav.desk{display:flex;gap:32px;font-size:14.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
-nav.desk a{padding:12px 2px;color:var(--muted)}
-nav.desk a:hover{color:var(--gold2)}
-.head-cta{display:flex;align-items:center;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--gold);background:linear-gradient(180deg,#d9b545,#a9821d);color:#1a1206;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;padding:13px 24px;border-radius:2px;transition:.2s}
-.btn:hover{filter:brightness(1.1)}
-.btn.ghost{background:transparent;color:var(--gold2)}
-.btn.ghost:hover{background:rgba(201,162,39,.12)}
-.btn.wa{background:#1d7a4c;border-color:#2ea36a;color:#eafff2}
-.burger{display:none;width:48px;height:48px;background:transparent;border:1px solid var(--line);border-radius:2px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
-.burger i{display:block;width:22px;height:2px;background:var(--gold2);transition:.25s}
-.burger.open i:nth-child(1){transform:translateY(8px) rotate(45deg)}
-.burger.open i:nth-child(2){opacity:0}
-.burger.open i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-.drawer{display:none;border-top:1px solid var(--line);background:#0e0809;padding:8px 20px 20px}
-.drawer.open{display:block}
-.drawer a{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid rgba(201,162,39,.14);font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);min-height:52px}
-.drawer a small{color:var(--gold);letter-spacing:.05em;text-transform:none;font-size:13px}
-.drawer .btn{width:100%;margin-top:16px}
-@media(max-width:860px){nav.desk,.head-cta{display:none}.burger{display:flex}.logo{position:absolute;left:50%;transform:translateX(-50%)}.logo img{height:80px}.head{position:relative;height:96px}}
+<div class="trust"><div class="wrap trust-in">
+<span><b>Free</b> 2ml Tester</span><span><b>Cash</b> on Delivery</span><span><b>13</b> Scents</span><span><b>Extrait</b> Strength</span><span><b>WhatsApp</b> Order</span>
+</div></div>
+<div class="strip" aria-hidden="true"><div class="strip-in" id="strip"></div></div>
 
-/* hero */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:.95fr 1.05fr;min-height:680px}
-.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:56px 36px 56px max(20px,calc((100vw - 1180px)/2 + 20px))}
-.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:12px;color:var(--gold2);font-weight:500;margin-bottom:20px}
-.hero-copy .eyebrow{font-size:12.5px;margin-bottom:18px}
-.eyebrow::before{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-right:14px}
-h1{font-family:'Playfair Display',serif;font-size:clamp(44px,4.8vw,68px);line-height:1.08;font-weight:600;text-transform:uppercase;letter-spacing:.015em}
-h1 em{font-family:'Great Vibes',cursive;font-style:normal;font-weight:400;text-transform:none;color:var(--gold2);font-size:1.18em;line-height:.9;letter-spacing:0;padding-right:.08em}
-h1 .rose{color:#e8c96a}
-.hero-copy p{color:var(--muted);font-size:17.5px;line-height:1.65;max-width:540px;margin:22px 0 6px}
-.price-line{display:flex;align-items:baseline;gap:14px;margin:20px 0 26px;flex-wrap:wrap}
-.price-line .big{font-family:'Playfair Display',serif;font-size:46px;font-weight:700;color:var(--gold2)}
-.price-line .per{color:var(--dim);letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;line-height:1.5}
-.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.hero-btns .btn{padding:17px 30px;font-size:14px}
-.hero-points{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:24px;color:var(--muted);font-size:14px;letter-spacing:.04em}
-.hero-points span::before{content:"◆";color:var(--gold);font-size:9px;margin-right:8px;vertical-align:2px}
-.hero-img{position:relative;min-height:680px}
-.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%}
-.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0%,transparent 26%),linear-gradient(0deg,rgba(10,6,7,.55),transparent 40%)}
-.hero-badge{position:absolute;z-index:2;right:22px;bottom:22px;background:rgba(10,6,7,.82);border:1px solid var(--line);padding:14px 20px;text-align:center;backdrop-filter:blur(6px)}
-.hero-badge b{font-family:'Playfair Display',serif;font-size:28px;color:var(--gold2);display:block;line-height:1.1}
-.hero-badge small{letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;color:var(--muted)}
-@media(max-width:860px){
-  .hero-grid{grid-template-columns:1fr;min-height:0}
-  .hero-copy{padding:44px 22px 44px;order:2}
-  .hero-copy .eyebrow{font-size:11.5px;letter-spacing:.16em;margin-bottom:18px}
-  .hero-copy h1{font-size:clamp(44px,12vw,56px);line-height:1.06}
-  .hero-copy p{font-size:17.5px;line-height:1.7;margin:20px 0 6px}
-  .price-line{gap:14px;margin:20px 0 24px}
-  .price-line .big{font-size:46px}
-  .price-line .per{font-size:12.5px}
-  .hero-btns{flex-direction:column;gap:12px}
-  .hero-btns .btn{width:100%;padding:18px 22px;font-size:14px;min-height:58px}
-  .hero-points{gap:10px 18px;margin-top:22px;font-size:14px}
-  .hero-img{order:1;min-height:0;height:580px}
-  .hero-img img{object-position:68% 30%}
-  .hero-img::after{background:linear-gradient(0deg,rgba(10,6,7,.5),transparent 45%)}
-  .hero-badge{right:16px;bottom:16px;padding:14px 19px}
-  .hero-badge b{font-size:28px}
-}
+<section id="collection"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">The Launch Collection</div><h2>Terah Scents, Ek Pehchan</h2><div class="rule"></div>
+<p>Har scent, ek hi saaf qeemat — 50ml Rs. 2,499, 100ml Rs. 4,500. Card par click karain, Top, Heart aur Base notes ki tafseel khul jaye gi.</p></div>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div>
+</div></section>
 
-/* trust strip */
-.trust{border-bottom:1px solid var(--line);background:var(--coal)}
-.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.trust-item{padding:26px 18px;text-align:center;border-right:1px solid rgba(201,162,39,.14)}
-.trust-item:last-child{border-right:0}
-.trust-item .ic{font-size:22px;color:var(--gold2);line-height:1}
-.trust-item b{display:block;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:13px;margin:10px 0 3px}
-.trust-item p{color:var(--dim);font-size:13px}
-@media(max-width:860px){.trust-grid{grid-template-columns:1fr 1fr}.trust-item:nth-child(2){border-right:0}.trust-item{border-bottom:1px solid rgba(201,162,39,.12)}}
+<section class="story" id="story"><div class="wrap"><div class="story-grid">
+<img src="assets/03-bottle-box-mockup.webp" alt="Gulava perfume bottle apne luxury box ke saath" loading="lazy">
+<div class="story-txt"><div class="eyebrow">Hamari Kahani</div><h2>Gulab Se Shuru,<br>Yaad Par Khatam</h2>
+<p><b>Gulava</b> ka naam gulab se hai — woh phool jo mohabbat, shaan aur yaad, teeno ki alamat hai. Hum ne wahi teen cheezain ek bottle mein band karne ki koshish ki hai.</p>
+<p>Kaala rang raat ki gehrai hai, sona shaan ki chamak, aur gehra gulabi rang woh jazba jo alfaz mein nahi aata. Yehi teen rang har Gulava design ki pehchan hain.</p>
+<p>Har order ke saath <b>free 2ml tester</b> milta hai — pehle tester try karain, pasand aaye to bottle kholain. Risk humara, khushbu aapki.</p>
+<div class="stats"><div class="stat"><b>13</b><span>Scents</span></div><div class="stat"><b>2,499</b><span>Rs. Se Shuru</span></div><div class="stat"><b>Free</b><span>2ml Tester</span></div></div>
+</div></div></div></section>
 
-/* sections */
-section{padding:84px 0}
-.sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
-.sec-head .eyebrow::after{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-left:14px}
-h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4.2vw,50px);font-weight:600;line-height:1.15}
-h2 em{color:var(--gold2);font-style:italic}
-.sec-head p{color:var(--muted);margin-top:14px;font-size:16px}
+<section id="videos" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Camera Ke Saamne</div><h2>Khushbu, Nazar Bhi Aaye</h2><div class="rule"></div></div>
+<div class="vid-grid" id="vidGrid"></div></div></section>
 
-/* category tabs */
-.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:42px}
-.tab{background:transparent;border:1px solid var(--line);color:var(--muted);padding:12px 28px;letter-spacing:.2em;text-transform:uppercase;font-size:13px;border-radius:999px;min-height:48px}
-.tab.active{background:linear-gradient(180deg,#d9b545,#a9821d);color:#1a1206;border-color:var(--gold);font-weight:600}
+<section id="notes" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Khushbu Ki Paratayn</div><h2>Teen Parat, Ek Ehsaas</h2><div class="rule"></div>
+<p>Har achi khushbu waqt ke saath khulti hai. Gulava ki har bottle in teen paraton se guzarti hai.</p></div>
+<div class="notes-grid">
+<div class="note"><div class="num">— I —</div><h3>Pehli Jhalak</h3><p>Spray karte hi taaza gulab aur halki si mithaas — woh pehla ehsaas jo sab ko mutawajjah kar de.</p></div>
+<div class="note"><div class="num">— II —</div><h3>Dil Ki Khushbu</h3><p>Gehra gulab, amber aur garam masalay — khushbu ka asal dil, jo ghanton saath chalta hai.</p></div>
+<div class="note"><div class="num">— III —</div><h3>Aakhri Yaad</h3><p>Oud, musk aur lakdi ki naram garmi — woh nishan jo kapdon par reh jata hai, aur yaadon mein bhi.</p></div>
+</div></div></section>
 
-/* product cards — saaf white stage, price range, hover Add to Cart */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:linear-gradient(180deg,#1d1013,#150b0e);border:1px solid rgba(201,162,39,.22);display:flex;flex-direction:column;overflow:hidden;transition:border-color .3s,box-shadow .3s}
-.card:hover{border-color:rgba(201,162,39,.55);box-shadow:0 20px 44px rgba(0,0,0,.5)}
-.card-media{position:relative;background:#0a0607;overflow:hidden}
-.card-img{display:block;width:100%;aspect-ratio:5/6;border:0;padding:0;background:#0a0607;cursor:pointer}
-.card-img img{width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .6s ease}
-.card:hover .card-img img{transform:scale(1.03)}
-.badge{position:absolute;top:14px;left:14px;background:var(--rose);color:#ffe3ea;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;z-index:3}
-.badge.gold{background:linear-gradient(180deg,#d9b545,#a9821d);color:#1a1206}
-.card-actions{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:8px;z-index:4;opacity:0;transform:translateY(calc(100% + 20px));transition:opacity .35s ease,transform .35s cubic-bezier(.22,.9,.3,1)}
-.card:hover .card-actions,.card:focus-within .card-actions{opacity:1;transform:translateY(0)}
-.card-actions .btn{padding:14px 10px;font-size:12.5px;min-height:48px;box-shadow:0 12px 26px rgba(0,0,0,.38)}
-.card-actions .add{flex:1}
-.card-actions .wa-btn{flex:0 0 52px;padding:14px 0}
-.wa-ic{width:20px;height:20px;flex-shrink:0}
-@media(hover:none){
-  .card-actions{opacity:1;transform:none}
-}
-.card{cursor:pointer}
-.card-actions-mobile{display:none}
-.card-body{padding:18px 18px 19px;display:flex;flex-direction:column;flex:1}
-.card-cat{letter-spacing:.24em;text-transform:uppercase;font-size:10.5px;color:var(--gold);font-weight:500}
-.card-name{background:none;border:0;text-align:left;color:var(--cream);font-family:'Playfair Display',serif;font-size:25px;font-weight:700;line-height:1.12;margin:5px 0 2px;padding:0;min-height:0}
-.card-name:hover{color:var(--gold2)}
-.inspired{color:#e06884;letter-spacing:.02em;font-style:italic;font-family:'Playfair Display',serif;font-size:15.5px}
-.card-price{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid rgba(201,162,39,.18)}
-.card-body .inspired{margin-bottom:14px}
-.price-range{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--gold2);white-space:nowrap;line-height:1.1}
-.price-range .dash{color:var(--dim);font-weight:500}
-.price-size{color:var(--dim);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
-@media(max-width:860px){
-  .grid{grid-template-columns:1fr 1fr;gap:12px}
-  .card-actions{display:none}
-  .card-actions-mobile{display:flex;gap:8px;margin-top:14px}
-  .card-actions-mobile .btn{padding:13px 4px;font-size:10.5px;letter-spacing:.03em;min-height:48px;white-space:nowrap}
-  .card-actions-mobile .add{flex:1}
-  .card-actions-mobile .wa-btn{flex:0 0 48px;padding:13px 0}
-  .card-body{padding:13px 13px 14px}
-  .card-name{font-size:19px}
-  .inspired{font-size:13px}
-  .card-body .inspired{margin-bottom:10px}
-  .card-price{padding-top:11px;flex-wrap:wrap;gap:2px 8px}
-  .price-range{font-size:17px}
-  .price-size{font-size:10px;letter-spacing:.12em}
-  .badge{top:9px;left:9px;font-size:9px;padding:5px 8px}
-}
+<section id="gift" style="padding-top:0"><div class="wrap"><div class="gift">
+<img src="assets/02-cover-banner.webp" alt="Gulava gift collection banner" loading="lazy">
+<div class="ov"><div class="eyebrow">Tohfa</div><h2>Kisi Khaas Ke Liye,<br>Khaas Tohfa</h2>
+<p>Saalgirah ho, shaadi ho, ya bas yunhi — Gulava ka luxury box har mauqay ko yaadgar bana deta hai. 50ml Rs. 2,499 se shuru, free tester ke saath.</p>
+<div><a class="btn btn-gold" href="#collection">Gift Chunein</a></div></div>
+</div></div></section>
 
-/* header cart */
-.head-right{display:flex;align-items:center;gap:10px}
-.cart-btn{position:relative;width:48px;height:48px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--gold2);display:flex;align-items:center;justify-content:center}
-.cart-btn:hover{background:rgba(201,162,39,.12)}
-.cart-btn svg{width:21px;height:21px}
-.cart-count{position:absolute;top:-7px;right:-7px;min-width:21px;height:21px;padding:0 5px;border-radius:999px;background:var(--rose);color:#ffe9c9;font-size:11.5px;font-weight:600;display:none;align-items:center;justify-content:center;border:1px solid rgba(255,233,201,.4)}
-.cart-count.show{display:flex}
-@media(max-width:860px){.head-right{margin-left:auto}}
+<section id="faq" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Aksar Poochhe Sawal</div><h2>Order Se Pehle</h2><div class="rule"></div></div>
+<div class="faq" id="faqList"></div></div></section>
 
-/* size selector */
-.size-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
-.size-btn{background:var(--panel);border:1px solid rgba(201,162,39,.25);color:var(--muted);padding:13px 10px;text-align:center;border-radius:2px;min-height:56px}
-.size-btn b{display:block;font-family:'Playfair Display',serif;font-size:20px;color:var(--cream);line-height:1.15}
-.size-btn small{font-size:12.5px;letter-spacing:.06em}
-.size-btn.active{border-color:var(--gold);background:rgba(201,162,39,.12);color:var(--gold2)}
-.size-btn.active b{color:var(--gold2)}
-.m-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.m-btns .btn{width:100%;padding:15px 8px;font-size:12.5px}
-@media(max-width:480px){.m-btns{grid-template-columns:1fr}}
+<section id="blog" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Khushbu Ki Samajh</div><h2>Sahi Intekhab, Asaan</h2><div class="rule"></div></div>
+<div class="blog-grid" id="blogGrid"></div></div></section>
 
-/* cart drawer */
-.cart-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(201,162,39,.16);align-items:center}
-.cart-item img{width:62px;height:74px;object-fit:cover;object-position:center 42%;background:#0a0607;padding:0;border:1px solid rgba(201,162,39,.25);flex-shrink:0}
-.ci-info{flex:1;min-width:0}
-.ci-info b{font-family:'Playfair Display',serif;font-size:19px;display:block;line-height:1.2}
-.ci-info small{color:var(--dim);font-size:12.5px;letter-spacing:.05em}
-.ci-line{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:9px;flex-wrap:wrap}
-.ci-qty{display:flex;align-items:center;border:1px solid var(--line)}
-.ci-qty button{width:38px;height:38px;background:transparent;border:0;color:var(--gold2);font-size:18px;min-height:38px}
-.ci-qty output{min-width:32px;text-align:center;font-size:15px}
-.ci-total{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--gold2)}
-.ci-remove{background:none;border:0;color:var(--dim);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:8px 2px;min-height:36px}
-.ci-remove:hover{color:#e06884}
-.cart-empty{text-align:center;padding:36px 10px;color:var(--muted)}
-.cart-empty .serif{font-size:28px;color:var(--cream);display:block;margin-bottom:8px}
+<section class="order" id="order" style="padding-top:0"><div class="wrap">
+<div class="eyebrow">Order Karain</div><h2>WhatsApp Par Order</h2><div class="rule"></div>
+<p>Bag mein apni pasand dalain, phir WhatsApp par message bhejain. Cash on Delivery — pehle khushbu dekhen, phir payment karain.</p>
+<a class="btn wa" id="waBtn" href="https://wa.me/923214650552?text=Assalam%20o%20Alaikum%2C%20mujhe%20Gulava%20perfume%20order%20karna%20hai" target="_blank" rel="noopener">WhatsApp Par Order Karain</a>
+<div class="steps">
+<div class="step"><b>1 &middot; Chunein</b><span>Collection se scent aur size chunein, bag mein dalain.</span></div>
+<div class="step"><b>2 &middot; Message</b><span>WhatsApp button dabain — pasand message mein tayyar milay gi.</span></div>
+<div class="step"><b>3 &middot; Delivery</b><span>Cash on Delivery par khushbu aap tak, free 2ml tester ke saath.</span></div>
+</div></div></section>
 
-/* videos */
-.videos{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-@media(max-width:860px){.vgrid{grid-template-columns:1fr 1fr;gap:12px}}
-.vcard{background:var(--panel);border:1px solid rgba(201,162,39,.2);overflow:hidden;display:flex;flex-direction:column}
-.vwrap{position:relative;aspect-ratio:9/12.5;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
-.vwrap video{width:100%;height:100%;object-fit:cover;display:block}
-.vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(10,6,7,.55);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(3px);transition:.25s;pointer-events:none}
-.vplay::after{content:"";border-left:16px solid var(--gold2);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
-.vwrap.playing .vplay{opacity:0}
-.vdur{position:absolute;right:10px;bottom:10px;background:rgba(10,6,7,.78);color:var(--cream);font-size:11.5px;padding:3px 8px;border-radius:2px;letter-spacing:.06em;pointer-events:none}
-.vinfo{padding:13px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.vinfo p{font-size:14px;color:var(--cream);line-height:1.45}
-.vrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto}
-.vscent{color:var(--gold);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
-.vlink{background:none;border:0;color:var(--gold2);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;padding:8px 2px;min-height:36px;white-space:nowrap}
-@media(max-width:860px){.vinfo{padding:11px 12px 12px}.vinfo p{font-size:13px}.vplay{width:48px;height:48px}}
+<footer><div class="wrap"><div class="logo">GULAVA</div><div class="ftag">Khushbu jo yaad rahe</div>
+<div class="flinks"><a href="#collection">Collection</a><a href="#story">Kahani</a><a href="#faq">Sawal Jawab</a><a href="#blog">Blog</a><a href="#order">Order</a></div>
+<small>GULAVA &middot; Luxury inspired perfumes &middot; Pakistan &middot; WhatsApp 0321-4650552</small></div></footer>
 
-/* why / box */
-.why{background:linear-gradient(180deg,var(--coal),#1c0a10 55%,var(--coal));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-@media(max-width:860px){.why-grid{grid-template-columns:1fr;gap:36px}}
-.why-img{border:1px solid var(--line);padding:0;background:#0a0607;overflow:hidden}
-.why-img img{width:100%;height:520px;object-fit:cover;object-position:center 30%;padding:0}
-@media(max-width:860px){.why-img img{height:400px}}
-.box-list{list-style:none;margin-top:28px}
-.box-list li{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid rgba(201,162,39,.15)}
-.box-list .n{font-family:'Playfair Display',serif;font-size:26px;color:var(--gold);font-weight:700;line-height:1.2;min-width:34px}
-.box-list b{font-weight:500;letter-spacing:.05em;display:block;font-size:16px}
-.box-list p{color:var(--muted);font-size:14.5px}
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+<header><h3>Aapka Bag</h3><button class="x" id="closeBag" aria-label="Bag band karain">&times;</button></header>
+<div class="bag-items" id="bagItems"></div>
+<div class="dfoot"><p>Free 2ml tester har order ke saath &middot; Cash on Delivery</p>
+<p class="total" id="bagTotal"></p>
+<a class="btn wa" id="bagWa" href="#" target="_blank" rel="noopener">WhatsApp Par Order Bhejain</a></div></aside>
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-@media(max-width:860px){.steps{grid-template-columns:1fr}}
-.step{border:1px solid rgba(201,162,39,.2);background:var(--panel);padding:34px 28px;text-align:center}
-.step .num{width:56px;height:56px;margin:0 auto 18px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--gold2)}
-.step h3{font-family:'Playfair Display',serif;font-size:27px;font-weight:600;margin-bottom:8px}
-.step p{color:var(--muted);font-size:15px}
-
-/* faq */
-.faq{max-width:820px;margin:0 auto}
-.faq-item{border-bottom:1px solid rgba(201,162,39,.2)}
-.faq-q{width:100%;background:none;border:0;color:var(--cream);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 4px;font-size:17px;font-weight:400;min-height:56px}
-.faq-q .plus{color:var(--gold2);font-size:26px;line-height:1;transition:.25s;flex-shrink:0}
-.faq-item.open .plus{transform:rotate(45deg)}
-.faq-a{display:none;color:var(--muted);padding:0 4px 24px;font-size:15.5px;max-width:700px}
-.faq-item.open .faq-a{display:block}
-
-/* final cta */
-.final{text-align:center;background:radial-gradient(800px 420px at 50% 110%,rgba(142,31,56,.55),transparent 70%),var(--coal);border-top:1px solid var(--line)}
-.final p{color:var(--muted);max-width:560px;margin:16px auto 30px;font-size:16.5px}
-
-footer{border-top:1px solid var(--line);padding:56px 0 40px;background:#070405}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-@media(max-width:860px){.foot-grid{grid-template-columns:1fr;gap:30px}}
-footer h4{letter-spacing:.24em;text-transform:uppercase;font-size:12.5px;color:var(--gold2);margin-bottom:16px;font-weight:500}
-footer a,footer p{color:var(--muted);font-size:14.5px;display:block;padding:6px 0;min-height:36px}
-footer a:hover{color:var(--gold2)}
-.foot-logo img{width:200px;height:auto}
-.copy{border-top:1px solid rgba(201,162,39,.14);margin-top:40px;padding-top:22px;text-align:center;color:var(--dim);font-size:13px}
-
-/* app-style bottom navigation (mobile) */
-.bottom-nav{display:none}
-@media(max-width:860px){
-  .bottom-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:58;background:rgba(13,7,9,.97);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 10px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:4px;box-shadow:0 -12px 32px rgba(0,0,0,.45)}
-  .bn-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;padding:7px 2px;background:transparent;border:0;border-radius:16px;color:var(--muted);font-size:11.5px;font-weight:500;letter-spacing:.04em;position:relative}
-  .bn-item svg{width:23px;height:23px}
-  .bn-item.active{color:var(--gold2);background:rgba(201,162,39,.13)}
-  .bn-item:active{transform:scale(.96)}
-  .bn-wa{color:#7ddba3}
-  .bn-wa svg{width:25px;height:25px}
-  .bn-count{position:absolute;top:4px;right:calc(50% - 25px);min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--rose);color:#ffe9c9;font-size:11px;font-weight:600;display:none;align-items:center;justify-content:center}
-  .bn-count.show{display:flex}
-}
-
-/* modal */
-.overlay{display:none;position:fixed;inset:0;z-index:90;background:rgba(4,2,3,.82);backdrop-filter:blur(5px);overflow-y:auto;padding:22px 14px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-.overlay.open{display:block}
-.modal{max-width:920px;margin:0 auto;background:var(--coal);border:1px solid var(--line);position:relative}
-.modal-x{position:absolute;top:12px;right:12px;z-index:3;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(10,6,7,.85);color:var(--gold2);font-size:22px;line-height:1}
-.m-grid{display:grid;grid-template-columns:1fr 1.1fr}
-@media(max-width:760px){.m-grid{grid-template-columns:1fr}}
-.m-img{min-height:340px;background:#0a0607;display:flex}
-.m-img img{width:100%;height:100%;object-fit:contain;object-position:center;padding:0;max-height:760px}
-@media(max-width:760px){.m-img img{height:460px;padding:0}}
-.m-body{padding:36px 34px 32px}
-@media(max-width:760px){.m-body{padding:28px 22px}}
-.m-body h3{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;line-height:1.05;margin:4px 0 2px}
-.m-desc{color:var(--muted);font-size:15.5px;margin:14px 0 20px}
-.notes-box{border:1px solid rgba(201,162,39,.38);background:linear-gradient(180deg,rgba(201,162,39,.08),rgba(142,31,56,.07));padding:18px 18px 8px;margin-bottom:20px}
-.notes-box h4{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;line-height:1.2;margin-bottom:2px}
-.notes-box .nb-sub{color:var(--muted);font-size:13.5px;margin-bottom:12px}
-.note-row{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:12px 0;border-top:1px dashed rgba(201,162,39,.25)}
-.note-row .nr-label{letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:var(--gold2);font-weight:600;padding-top:3px}
-.note-row .nr-label small{display:block;letter-spacing:.02em;text-transform:none;color:var(--dim);font-size:11.5px;font-weight:400;margin-top:3px;line-height:1.4}
-.note-row .nr-notes{font-size:16px;color:var(--cream);font-weight:500;line-height:1.45}
-.note-row .nr-feel{color:var(--muted);font-size:13.5px;line-height:1.55;margin-top:3px}
-@media(max-width:760px){.note-row{grid-template-columns:70px 1fr;gap:10px}.notes-box{padding:16px 14px 6px}}
-.m-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px;text-align:center}
-.m-stats div{background:var(--panel);border:1px solid rgba(201,162,39,.16);padding:13px 6px}
-.m-stats b{display:block;font-family:'Playfair Display',serif;font-size:23px;color:var(--gold2);line-height:1.15}
-.m-stats small{color:var(--dim);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
-.qty-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
-.qty{display:flex;align-items:center;border:1px solid var(--line)}
-.qty button{width:48px;height:48px;background:transparent;border:0;color:var(--gold2);font-size:22px}
-.qty output{min-width:44px;text-align:center;font-size:17px;font-weight:500}
-.ship-note{font-size:13.5px;color:var(--muted)}
-.ship-note b{color:#7ddba3;font-weight:500}
-.summary{border:1px solid rgba(201,162,39,.22);background:rgba(201,162,39,.04);padding:16px 18px;margin-bottom:18px;font-size:15px}
-.summary div{display:flex;justify-content:space-between;padding:4px 0;color:var(--muted)}
-.summary div.total{border-top:1px solid rgba(201,162,39,.25);margin-top:8px;padding-top:12px;color:var(--cream);font-weight:500;font-size:17px}
-.summary .free{color:#7ddba3}
-.m-body .btn{width:100%;padding:16px}
-.m-fine{text-align:center;color:var(--dim);font-size:13px;margin-top:13px}
-
-/* ===== mobile app look: bare button, rounded cards, bottom-sheet detail/cart ===== */
-@keyframes sheetUp{from{transform:translateY(38px);opacity:.55}to{transform:translateY(0);opacity:1}}
-@media(max-width:860px){
-  html{scroll-padding-top:112px}
-  .wrap{padding:0 16px}
-  .announce{font-size:10.5px;letter-spacing:.08em;padding:8px 12px;line-height:1.55}
-  .burger,.cart-btn{width:50px;height:50px;border-radius:14px}
-  .drawer{padding:10px 16px 22px;border-radius:0 0 22px 22px}
-  .drawer a{min-height:57px;padding:15px 4px}
-  .drawer .btn{min-height:57px;border-radius:14px}
-  .hero-img{height:min(56dvh,500px);min-height:400px}
-  .hero-copy{padding:36px 20px 42px}
-  .hero-copy .eyebrow{font-size:11px;letter-spacing:.13em}
-  .eyebrow::before{width:24px;margin-right:10px}
-  .sec-head .eyebrow::after{width:24px;margin-left:10px}
-  .hero-copy h1{font-size:clamp(40px,11.5vw,54px)}
-  .hero-copy p{font-size:16.5px}
-  .price-line .big{font-size:42px}
-  .hero-btns .btn{border-radius:14px;min-height:58px}
-  .trust-item{padding:20px 12px}
-  .trust-item b{font-size:12px;letter-spacing:.07em}
-  .trust-item p{font-size:12.5px}
-  section{padding:58px 0}
-  .sec-head{margin-bottom:32px}
-  .sec-head .eyebrow{font-size:11px;letter-spacing:.14em}
-  h2{font-size:clamp(30px,8.6vw,40px)}
-  .sec-head p{font-size:15.5px}
-  .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-  .tab{padding:12px 2px;font-size:12px;letter-spacing:.07em;min-height:52px}
-  .grid{gap:12px}
-  .card{border-radius:18px;box-shadow:0 14px 30px rgba(0,0,0,.38)}
-  .card-media{border-radius:18px 18px 0 0}
-  .badge{border-radius:999px}
-  .card-body{padding:14px 13px 15px}
-  .card-name{font-size:20px;padding:3px 0;min-height:34px}
-  .inspired{font-size:13.5px}
-  .card-price{flex-direction:column;align-items:flex-start;gap:1px}
-  .price-range{font-size:clamp(15px,4.5vw,17.5px)}
-  .price-size{font-size:10.5px}
-  .card-actions-mobile{gap:8px;margin-top:13px}
-  .card-actions-mobile .btn{min-height:52px;border-radius:13px;font-size:11.5px;letter-spacing:.04em;padding:13px 2px}
-  .card-actions-mobile .wa-btn{flex:0 0 52px}
-  .card-actions-mobile .wa-ic{width:22px;height:22px}
-  .btn:active{transform:scale(.98)}
-  .vgrid{gap:12px}
-  .vcard{border-radius:16px}
-  .vlink{min-height:44px;padding:10px 2px}
-  .why-img{border-radius:18px}
-  .why-img img{height:370px}
-  .box-list li{padding:15px 0}
-  .step{border-radius:18px;padding:28px 22px}
-  .faq-q{font-size:16px;min-height:60px;padding:19px 2px}
-  .final .btn{width:100%;max-width:360px;min-height:58px;border-radius:14px}
-  footer{padding:48px 0 34px}
-  footer a,footer p{min-height:44px;padding:9px 0}
-  .foot-logo img{width:175px}
-  .overlay{padding:0}
-  .overlay.open{display:flex;align-items:flex-end}
-  .modal{width:100%;max-height:94dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;border-radius:24px 24px 0 0;border-bottom:0;animation:sheetUp .32s cubic-bezier(.22,.9,.3,1)}
-  .modal-x{position:sticky;top:12px;float:right;margin:12px 12px -62px 0;width:50px;height:50px}
-  .m-img{min-height:0}
-  .m-img img{height:380px}
-  .m-body{padding:26px 20px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .m-body h3{font-size:37px}
-  .notes-box{border-radius:16px}
-  .m-stats div{border-radius:12px}
-  .m-stats b{font-size:20px}
-  .size-btn{min-height:66px;border-radius:14px}
-  .qty button{width:54px;height:54px}
-  .summary{border-radius:14px}
-  .m-btns .btn{min-height:58px;border-radius:14px;font-size:13.5px}
-  .cart-item img{width:56px;height:68px;border-radius:10px}
-  .ci-qty button{width:44px;height:44px;min-height:44px}
-  .ci-remove{min-height:44px;padding:10px 2px}
-}
-@media(max-width:350px){
-  .grid{grid-template-columns:1fr}
-  .card-name{font-size:24px}
-  .price-range{font-size:21px}
-  .card-actions-mobile .btn{font-size:13px}
-  .tabs{grid-template-columns:1fr 1fr}
-  .hero-copy h1{font-size:38px}
-}
-
-/* WhatsApp order sheet — iframe se app na khule to copy/share ka pakka rasta */
-#waOverlay{z-index:120}
-.wa-sheet{max-width:520px}
-.wa-number{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid rgba(201,162,39,.35);background:rgba(201,162,39,.06);padding:14px 16px;margin:16px 0;border-radius:14px}
-.wa-number b{font-family:'Playfair Display',serif;font-size:23px;white-space:nowrap;letter-spacing:.04em;color:var(--gold2);user-select:all;-webkit-user-select:all}
-.wa-number small{display:block;color:var(--dim);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-.wa-number button{flex:0 0 auto;background:transparent;border:1px solid var(--gold);color:var(--gold2);padding:11px 16px;border-radius:10px;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;min-height:48px}
-.wa-actions{display:grid;gap:10px}
-.wa-actions .btn{width:100%;padding:16px 12px;font-size:13.5px;border-radius:14px;min-height:58px}
-.wa-msg{white-space:pre-wrap;word-break:break-word;font-family:'Poppins',system-ui,sans-serif;font-size:13.5px;line-height:1.55;color:var(--muted);background:var(--panel);border:1px solid rgba(201,162,39,.2);border-radius:14px;padding:14px 16px;max-height:168px;overflow-y:auto;margin-top:16px;user-select:text;-webkit-user-select:text}
-.wa-note{color:var(--dim);font-size:13px;line-height:1.55;margin-top:14px;text-align:center}
-.toast{position:fixed;left:50%;bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,16px);z-index:140;background:#1d7a4c;color:#eafff2;border:1px solid #2ea36a;padding:14px 20px;border-radius:14px;font-size:14.5px;font-weight:500;box-shadow:0 16px 36px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.3s;max-width:calc(100vw - 32px);text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(min-width:861px){.toast{bottom:28px}}
-
-/* blog */
-.blog{background:var(--coal);border-top:1px solid var(--line)}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media(max-width:860px){.blog-grid{grid-template-columns:1fr;gap:16px}}
-.bcard{background:linear-gradient(180deg,#1d1013,#150b0e);border:1px solid rgba(201,162,39,.22);overflow:hidden;display:flex;flex-direction:column;text-align:left;color:var(--cream);padding:0;width:100%}
-.bcard:hover{border-color:rgba(201,162,39,.55)}
-.bcard img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 35%}
-.bcard-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
-.bcard h3{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.22;margin:6px 0 8px}
-.bcard p{color:var(--muted);font-size:14.5px;line-height:1.6}
-.bcard-meta{display:flex;justify-content:space-between;gap:10px;margin-top:auto;padding-top:16px;color:var(--dim);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
-.bcard-meta b{color:var(--gold2);font-weight:600}
-.blog-tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:36px}
-.blog-tabs .tab{padding:10px 20px;font-size:12px;min-height:46px}
-@media(max-width:860px){.bcard{border-radius:18px}.bcard img{aspect-ratio:16/9}.bcard h3{font-size:22px}}
-.article-hero{width:100%;height:340px;object-fit:cover;object-position:center 35%}
-@media(max-width:760px){.article-hero{height:230px}}
-.article-body h2{font-size:clamp(30px,5vw,42px);line-height:1.18;margin:6px 0 10px}
-.article-meta{color:var(--dim);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
-.article-body h3{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--gold2);margin:28px 0 8px;line-height:1.25}
-.article-body p{color:var(--muted);font-size:16px;line-height:1.75;margin-bottom:12px}
-.article-body ul{margin:0 0 14px 20px;color:var(--muted);font-size:15.5px;line-height:1.75}
-.article-body li{margin-bottom:6px}
-.article-body .lead{font-size:17.5px;color:var(--cream)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto!important}}
-
-/* === Merged best: red/golden listing style + NorthSage content (31 Dec) === */
-:root{--black:#0B0B0D;--coal:#131114;--panel:#170d10;--line:rgba(201,162,75,.55);--gold:#C9A24B;--gold2:#E8C97A;--rose:#A52A3A;--rose2:#7A1F2B;--cream:#F6EFE6;--muted:#D8C9B4;--dim:#B8AC9C}
-body{background:radial-gradient(900px 500px at 50% -100px,rgba(122,31,43,.45),transparent 60%),var(--black)}
-.card,.bcard{border:1px solid var(--gold)!important;outline:1px solid rgba(201,162,75,.35);outline-offset:-6px;border-radius:6px!important;background:linear-gradient(180deg,#1a1114,#100d10)!important;box-shadow:0 14px 34px rgba(0,0,0,.55)}
-.card:hover,.bcard:hover{border-color:var(--gold2)!important;transform:translateY(-3px)}
-.card{transition:transform .25s,border-color .25s}
-.card-img,.card-media{border-bottom:1px solid rgba(201,162,75,.5)}
-.card-name{color:var(--gold2)!important;letter-spacing:.02em}
-.card-price{color:#fff!important;font-weight:700}
-.card-cat{color:#f0b7be!important;letter-spacing:.16em;text-transform:uppercase}
-.btn{border-radius:4px!important;min-height:48px}
-.btn.add{background:linear-gradient(180deg,#E8C97A,#C9A24B)!important;color:#1a1405!important}
-.btn.wa{background:linear-gradient(180deg,#2E7D4F,#1d5c39)!important}
-.announce{background:linear-gradient(90deg,var(--rose2),var(--rose),var(--rose2))!important}
-header{border-bottom:1px solid var(--gold)!important}
-:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
-@media(max-width:640px){.card{outline-offset:-4px}.btn{min-height:48px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Blog","name":"Gulava Blog — Perfume Guide","description":"Perfume lasting tips, notes guide, men and women perfume guide, season guide — Gulava Lahore.","blogPost":[{"@type":"BlogPosting","headline":"Perfume Lasting Tips: Khushbu Der Tak Kaise Rakhein?"},{"@type":"BlogPosting","headline":"Perfume Notes Guide: Top, Heart Aur Base Notes Kya Hote Hain?"},{"@type":"BlogPosting","headline":"Men Perfume Guide: Office, Mehfil Aur Roz Ke Liye Sahi Scent"},{"@type":"BlogPosting","headline":"Women Perfume Guide: Phool, Mithaas Ya Taazgi"},{"@type":"BlogPosting","headline":"Season Guide: Garmi Mein Kaun Sa Perfume, Sardi Mein Kaun Sa?"},{"@type":"BlogPosting","headline":"Longevity Aur Sillage Mein Kya Farq Hai?"}]}
-</script>
-</head>
-<body>
-
-<div class="announce">Cash on Delivery &nbsp;·&nbsp; <b>Free Tester</b> with every order &nbsp;·&nbsp; Free shipping over <b>Rs. 3,000</b></div>
-
-<header>
-  <div class="wrap head">
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
-    <a class="logo" href="#top" aria-label="Gulava home"><img src="assets/gulava-logo.png" alt="Gulava golden logo"></a>
-    <nav class="desk" aria-label="Main">
-      <a href="#shop">Shop</a>
-      <a href="#shop" data-cat-link="men">Men</a>
-      <a href="#shop" data-cat-link="women">Women</a>
-      <a href="#shop" data-cat-link="unisex">Unisex</a>
-      <a href="#videos">Videos</a>
-      <a href="#blog">Blog</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="head-right">
-      <button class="cart-btn" id="cartBtn" aria-label="Cart dekhein">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h15l-1.5 9h-12z"/><path d="M6 8L5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
-        <span class="cart-count" id="cartCount">0</span>
-      </button>
-      <div class="head-cta">
-        <a class="btn" data-help href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer">Order Now</a>
-      </div>
-    </div>
-  </div>
-  <nav class="drawer" id="drawer" aria-label="Mobile">
-    <a href="#shop" data-cat-link="all">Shop All <small>13 scents</small></a>
-    <a href="#shop" data-cat-link="men">Men <small>Rs. 2,499 se</small></a>
-    <a href="#shop" data-cat-link="women">Women <small>Rs. 2,499 se</small></a>
-    <a href="#shop" data-cat-link="unisex">Unisex <small>Rs. 2,499 se</small></a>
-    <a href="#videos">Videos</a>
-    <a href="#why">Why Gulava</a>
-    <a href="#blog">Blog <small>perfume guide</small></a>
-    <a href="#faq">FAQ</a>
-    <a class="btn wa" data-help href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
-  </nav>
-</header>
-
-<main id="top">
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <div class="eyebrow">Luxury Inspired Perfumes · Lahore</div>
-        <h1>Mehngi khushbu,<br><em>samajhdar</em> <span class="rose">qeemat.</span></h1>
-        <p>Designer-inspired scents, blended strong and bottled like a luxury house — black glass, gold cap, deep rose soul. Pehle tester se check karo, phir bottle kholo.</p>
-        <div class="price-line">
-          <span class="big">Rs. 2,499</span>
-          <span class="per">50ml se shuru · 100ml Rs. 4,500<br>koi hidden charge nahi</span>
-        </div>
-        <div class="hero-btns">
-          <a class="btn" href="#shop">Shop the 13 Scents</a>
-          <a class="btn ghost" data-help href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
-        </div>
-        <div class="hero-points">
-          <span>Cash on Delivery</span>
-          <span>Free 2ml tester</span>
-          <span>Free shipping Rs. 3,000+</span>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="assets/hero.webp" alt="Gulava Chamra Darbar black and deep red perfume bottle with its black gift box among deep red roses">
-        <div class="hero-badge"><b>50ml</b><small>Extrait Strength</small></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TRUST -->
-  <div class="trust">
-    <div class="wrap trust-grid">
-      <div class="trust-item"><div class="ic">⬢</div><b>Cash on Delivery</b><p>Pehle parcel, phir payment</p></div>
-      <div class="trust-item"><div class="ic">✦</div><b>Free Tester</b><p>Har order ke saath 2ml tester</p></div>
-      <div class="trust-item"><div class="ic">⬣</div><b>Free Shipping</b><p>Rs. 3,000 se upar ke orders par</p></div>
-      <div class="trust-item"><div class="ic">♛</div><b>Sealed Bottle</b><p>Tester pasand na aaye to sealed bottle wapas</p></div>
-    </div>
-  </div>
-
-  <!-- SHOP -->
-  <section id="shop">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:30px">
-        <div class="eyebrow">The Launch Collection</div>
-        <h2>Terah scents. <em>Har ek</em> apni pehchan.</h2>
-        <p>Rs. 2,499 – 4,500 (50ml – 100ml) — har scent, ek hi saaf qeemat. Kisi bhi card par click karein, us flavour ke Top, Heart aur Base notes detail mein milen ge, bilkul bottle ke sticker ki tarah.</p>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="Categories" style="margin-bottom:30px">
-        <button class="tab active" data-cat="all">All</button>
-        <button class="tab" data-cat="men">Men</button>
-        <button class="tab" data-cat="women">Women</button>
-        <button class="tab" data-cat="unisex">Unisex</button>
-      </div>
-
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
-
-  <!-- VIDEOS -->
-  <section class="videos" id="videos">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:34px">
-        <div class="eyebrow">Gulava Community</div>
-        <h2>Khushbu, <em>camera</em> ke saamne</h2>
-        <p>Har scent ki chhoti si jhalak. Play dabayein, bottle ko qareeb se dekhein, phir apna scent chunein.</p>
-      </div>
-      <div class="vgrid" id="vgrid"></div>
-    </div>
-  </section>
-
-  <!-- WHY / IN THE BOX -->
-  <section class="why" id="why">
-    <div class="wrap why-grid">
-      <div class="why-img"><img src="assets/shahi-scene.webp" alt="Gulava Shahi Bagh amber bottle with ornate gold ball cap with golden GULAVA label among deep red roses on black marble"></div>
-      <div>
-        <div class="eyebrow">Har Box Mein Kya Milta Hai</div>
-        <h2>Risk humara,<br><em>khushbu</em> aapki.</h2>
-        <ul class="box-list">
-          <li><span class="n">01</span><div><b>50ml / 100ml Sealed Bottle</b><p>Black glass, gold cap, gift-ready box. Bottle sealed rehti hai jab tak aap khud na kholein.</p></div></li>
-          <li><span class="n">02</span><div><b>Free 2ml Tester</b><p>Pehle tester spray karo. Pasand na aaye to sealed bottle wapas — yehi asal bharosa hai.</p></div></li>
-          <li><span class="n">03</span><div><b>Cash on Delivery</b><p>Advance ek rupya nahi. Parcel haath mein, phir payment rider ko.</p></div></li>
-          <li><span class="n">04</span><div><b>Saaf Qeemat</b><p>50ml Rs. 2,499, 100ml Rs. 4,500 — har scent. Permanent jhooti sale nahi, chhupa charge nahi.</p></div></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW TO ORDER -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Order Karna Asaan Hai</div>
-        <h2>Teen steps, <em>bas.</em></h2>
-      </div>
-      <div class="steps">
-        <div class="step"><div class="num">1</div><h3>Scent Chunein</h3><p>Terah scents mein se apna pasandeeda chunein, 50ml ya 100ml. Confuse hain? Subah Darbar sab se safe choice hai.</p></div>
-        <div class="step"><div class="num">2</div><h3>Cart Ya WhatsApp</h3><p>Add to Cart karke ek saath order karein, ya seedha WhatsApp button se. Naam aur address bhejein, hum confirm kar dein ge.</p></div>
-        <div class="step"><div class="num">3</div><h3>Tester, Phir Payment</h3><p>Parcel mile to pehle free tester check karein. Pasand aaye to COD payment karein.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" style="padding-top:20px">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Sawal Jawab</div>
-        <h2>Aksar poochhe <em>sawal</em></h2>
-      </div>
-      <div class="faq" id="faqList"></div>
-    </div>
-  </section>
-
-  <!-- BLOG -->
-  <section class="blog" id="blog">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Gulava Blog · Perfume Guide</div>
-        <h2>Khushbu ki <em>samajh,</em> sahi intekhab</h2>
-        <p>Perfume lasting tips, notes guide, men aur women ke liye scent guide, aur har season ke liye sahi khushbu — sab kuch asaan Roman Urdu mein.</p>
-      </div>
-      <div class="blog-tabs" id="blogTabs" role="tablist" aria-label="Blog categories">
-        <button class="tab active" data-bcat="all">Sab Articles</button>
-        <button class="tab" data-bcat="Lasting Tips">Lasting Tips</button>
-        <button class="tab" data-bcat="Notes Guide">Notes Guide</button>
-        <button class="tab" data-bcat="Men Guide">Men Guide</button>
-        <button class="tab" data-bcat="Women Guide">Women Guide</button>
-        <button class="tab" data-bcat="Season Guide">Season Guide</button>
-      </div>
-      <div class="blog-grid" id="blogGrid"></div>
-    </div>
-  </section>
-
-  <!-- FINAL -->
-  <section class="final">
-    <div class="wrap">
-      <div class="eyebrow">Gulava · Lahore</div>
-      <h2>Aaj hi apni <em>pehchan</em> chunein</h2>
-      <p>50ml Rs. 2,499, 100ml Rs. 4,500, free tester, Cash on Delivery. Rs. 3,000 se upar ke order par shipping bhi free.</p>
-      <a class="btn" data-help href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer" style="padding:17px 38px">WhatsApp Par Order Karein</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <div class="foot-logo"><img src="assets/gulava-logo.png" alt="Gulava golden logo"></div>
-        <p style="margin-top:12px;max-width:340px">Luxury inspired perfumes from Lahore. Black, gold aur gehra gulab — har bottle mein.</p>
-      </div>
-      <div>
-        <h4>Shop</h4>
-        <a href="#shop" data-cat-link="men">Men</a>
-        <a href="#shop" data-cat-link="women">Women</a>
-        <a href="#shop" data-cat-link="unisex">Unisex</a>
-        <a href="#shop">All Scents</a>
-      </div>
-      <div>
-        <h4>Madad</h4>
-        <a href="#blog">Blog — Perfume Guide</a>
-        <a href="#faq">FAQ</a>
-        <a href="#why">Free Tester Policy</a>
-        <a href="#faq">Delivery &amp; COD</a>
-        <a href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20ke%20baare%20mein%20maloomat%20chahiye." target="_blank" rel="noopener noreferrer">WhatsApp: 0321-4650552</a>
-        <a href="#top">Upar Jayein</a>
-      </div>
-    </div>
-    <div class="copy">© 2026 Gulava · Lahore, Pakistan · Cash on Delivery available nationwide</div>
-  </div>
-</footer>
-
-<nav class="bottom-nav" aria-label="Mobile navigation">
-  <a class="bn-item active" data-bn="home" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>Home</span></a>
-  <a class="bn-item" data-bn="shop" href="#shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>Shop</span></a>
-  <button class="bn-item" id="bnCart" aria-label="Cart dekhein"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h15l-1.5 9h-12z"/><path d="M6 8L5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg><span>Cart</span><span class="bn-count" id="bnCount">0</span></button>
-  <a class="bn-item bn-wa" data-help href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.14c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.37-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
-</nav>
-
-<!-- PRODUCT DETAIL -->
-<div class="overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-label="Product detail">
-  <div class="modal">
-    <button class="modal-x" data-close aria-label="Close">×</button>
-    <div class="m-grid">
-      <div class="m-img"><img id="mImg" src="assets/subah-darbar.webp" alt=""></div>
-      <div class="m-body">
-        <div class="card-cat" id="mCat"></div>
-        <h3 id="mName"></h3>
-        <div class="inspired" id="mInspired"></div>
-        <p class="m-desc" id="mDesc"></p>
-        <div class="notes-box">
-          <h4>Is khushbu mein kya kya hai?</h4>
-          <p class="nb-sub">Bottle ke sticker par likhe notes — pehle spray se aakhir tak khushbu is tarah khulti hai:</p>
-          <div class="note-row">
-            <div class="nr-label">Top Notes<small>Pehle 15–30 minute</small></div>
-            <div><div class="nr-notes" id="mTop"></div><p class="nr-feel" id="mTopFeel"></p></div>
-          </div>
-          <div class="note-row">
-            <div class="nr-label">Heart Notes<small>Darmiyan ke 2–4 ghante</small></div>
-            <div><div class="nr-notes" id="mHeart"></div><p class="nr-feel" id="mHeartFeel"></p></div>
-          </div>
-          <div class="note-row">
-            <div class="nr-label">Base Notes<small>Aakhir tak, kapron par der tak</small></div>
-            <div><div class="nr-notes" id="mBase"></div><p class="nr-feel" id="mBaseFeel"></p></div>
-          </div>
-        </div>
-        <div class="m-stats">
-          <div><b id="mLong"></b><small>Longevity</small></div>
-          <div><b id="mSillage"></b><small>Sillage</small></div>
-          <div><b id="mBest"></b><small>Best For</small></div>
-        </div>
-        <div class="size-row" role="group" aria-label="Size chunein">
-          <button class="size-btn active" data-size="50"><b>50ml</b><small>Rs. 2,499</small></button>
-          <button class="size-btn" data-size="100"><b>100ml</b><small>Rs. 4,500 · zyada value</small></button>
-        </div>
-        <div class="qty-row">
-          <div class="qty">
-            <button id="qMinus" aria-label="Kam karein">−</button>
-            <output id="qOut">1</output>
-            <button id="qPlus" aria-label="Zyada karein">+</button>
-          </div>
-          <div class="ship-note" id="shipNote"></div>
-        </div>
-        <div class="summary" id="summary"></div>
-        <div class="m-btns">
-          <button class="btn" id="mAdd">Add to Cart</button>
-          <a class="btn wa" id="mOrder" href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer">WhatsApp Order — COD</a>
-        </div>
-        <p class="m-fine">Free 2ml tester har order ke saath · Sealed bottle wapas agar tester pasand na aaye</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CART -->
-<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Cart">
-  <div class="modal" style="max-width:560px">
-    <button class="modal-x" data-close aria-label="Close">×</button>
-    <div class="m-body">
-      <div class="card-cat">Aap Ka Cart</div>
-      <h3 style="font-size:36px">Cart</h3>
-      <div id="cartItems"></div>
-      <div class="summary" id="cartSummary" style="margin-top:18px"></div>
-      <a class="btn wa" id="cartOrder" href="https://api.whatsapp.com/send?phone=923214650552&amp;text=Assalam%20o%20Alaikum!%20Mujhe%20Gulava%20perfume%20lene%20mein%20madad%20chahiye." target="_blank" rel="noopener noreferrer" style="width:100%;padding:16px">WhatsApp Par Order Karein — COD</a>
-      <p class="m-fine">Free 2ml tester har bottle ke saath · Payment parcel milne par</p>
-    </div>
-  </div>
-</div>
-
-
-<!-- BLOG ARTICLE -->
-<div class="overlay" id="articleOverlay" role="dialog" aria-modal="true" aria-label="Blog article">
-  <div class="modal" style="max-width:780px">
-    <button class="modal-x" data-close aria-label="Close">×</button>
-    <img class="article-hero" id="aImg" src="assets/hero.webp" alt="">
-    <div class="m-body article-body" id="aBody"></div>
-  </div>
-</div>
-
-<!-- WHATSAPP ORDER SHEET -->
-<div class="overlay" id="waOverlay" role="dialog" aria-modal="true" aria-label="WhatsApp order">
-  <div class="modal wa-sheet">
-    <button class="modal-x" data-close aria-label="Close">×</button>
-    <div class="m-body">
-      <div class="card-cat">Order Tayyar Hai</div>
-      <h3 style="font-size:34px">WhatsApp Par Bhejein</h3>
-      <div class="wa-number">
-        <div><small>WhatsApp Number</small><b id="waNumText">0321-4650552</b></div>
-        <button id="waCopyNum" type="button">Number Copy</button>
-      </div>
-      <div class="wa-actions">
-        <a class="btn wa" id="waOpen" href="https://api.whatsapp.com/send?phone=923214650552" target="_blank" rel="noopener noreferrer">WhatsApp Kholein</a>
-        <button class="btn" id="waShare" type="button">Share Karein — WhatsApp Chunein</button>
-        <button class="btn ghost" id="waCopyMsg" type="button">Order Message Copy Karein</button>
-        <a class="btn ghost" href="tel:+923214650552">Call Karein: 0321-4650552</a>
-      </div>
-      <pre class="wa-msg" id="waMsgPreview"></pre>
-      <p class="wa-note">Agar &ldquo;WhatsApp Kholein&rdquo; se app na khule to &ldquo;Order Message Copy&rdquo; dabayein, phir WhatsApp mein <b>0321-4650552</b> par paste karke bhej dein — order bilkul tayyar mile ga.</p>
-    </div>
-  </div>
-</div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-box">
+<button class="x modal-x" id="closeModal" aria-label="Band karain">&times;</button>
+<div class="modal-grid" id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div>
 
 <script>
-var PRICES = { '50': 2499, '100': 4500 }, SHIP = 250, FREE_OVER = 3000;
-var WA_NUMBER = '923214650552'; /* 0321-4650552, waqti number */
-var ADDRESS_LINES = '\n\nNaam: \nSheher: \nAddress: ';
-var WA_ICON = '<svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.14c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.37-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>';
-var PRODUCTS = [
-  {
-    id:'subah-darbar', name:'Subah Darbar', cat:'Men', cats:['men'], badge:'Best Seller', badgeGold:true,
-    inspired:'Office for Men inspired',
-    img:'assets/subah-darbar.webp', alt:'Gulava Subah Darbar black and red perfume bottle',
-    desc:'Subah office jaate hue do spray, shaam tak saaf aur pur-aitmaad khushbu. Na zyada tez, na halki — bilkul wohi jo ek boss pehenta hai.',
-    top:'Bergamot, Ambroxan, Orris', heart:'Jasmine, Amber, Ambergris', base:'Musk, Patchouli, Woody Notes',
-    topFeel:'Pehla spray thanda aur saaf — khatti bergamot ki tazgi, bilkul fresh shirt wali feel.',
-    heartFeel:'Phir halki jasmine aur amber ki saaf khushbu aati hai — office ke liye perfect, kisi ko tang nahi karti.',
-    baseFeel:'Aakhir mein musk aur halki lakdi reh jati hai jo kapron par shaam tak saaf mehsoos hoti hai.',
-    long:'6–8 ghante', sillage:'Medium', best:'Office / Roz'
-  },
-  {
-    id:'thanda-safar', name:'Thanda Safar', cat:'Men', cats:['men'], badge:'Fresh & Bold', badgeGold:false,
-    inspired:'Sauvage inspired',
-    img:'assets/thanda-safar.webp', alt:'Gulava Thanda Safar clear faceted perfume bottle with geometric cap',
-    desc:'Thandi bergamot ki pehli lehar, phir kaali mirch aur lavender ka josh. Garmi mein bhi fresh, mehfil mein bhi numaya.',
-    top:'Bergamot, Black Pepper', heart:'Lavender, Geranium, Sichuan Pepper', base:'Ambroxan, Cedarwood, Labdanum',
-    topFeel:'Pehla spray tez aur thanda — bergamot ki tazgi ke saath kaali mirch ka halka jhatka.',
-    heartFeel:'Darmiyan mein lavender aur masalay ki garam khushbu khulti hai, jo isay bold aur mardana banati hai.',
-    baseFeel:'Aakhir mein ambroxan aur lakdi ki gehri khushbu reh jati hai — yehi is ki der tak rehne wali pehchan hai.',
-    long:'7–9 ghante', sillage:'Strong', best:'Din / Garmi'
-  },
-  {
-    id:'taj-bagh', name:'Taj Bagh', cat:'Unisex', cats:['unisex','men'], badge:'Premium Pick', badgeGold:true,
-    inspired:'Aventus VIP inspired',
-    img:'assets/taj-bagh.webp', alt:'Gulava Taj Bagh deep red perfume bottle',
-    desc:'Ananas aur blackcurrant ki shahi mithaas, peeche halka dhuaan aur oakmoss. Jo ek dafa soonghe, dobara poochhe ga: ye kya lagaya hai?',
-    top:'Pineapple, Bergamot, Blackcurrant, Apple', heart:'Rose, Birch, Patchouli, Jasmine', base:'Oakmoss, Musk, Ambergris, Vanilla',
-    topFeel:'Pehla spray ananas ki meethi, ras bhari tazgi — foran tawajjo kheenchti hai.',
-    heartFeel:'Phir gulab aur halke dhuaan-daar birch ki shahi khushbu aati hai, jaise kisi mehngi mehfil ki hawa.',
-    baseFeel:'Aakhir mein oakmoss, musk aur halki vanilla reh jati hai — naram, shahi aur der tak yaad rehne wali.',
-    long:'8–10 ghante', sillage:'Strong', best:'Mehfil / Raat'
-  },
-  {
-    id:'darbar', name:'Darbar Noir', cat:'Men', cats:['men'], badge:'', badgeGold:false,
-    inspired:'Aventus Absolute inspired',
-    img:'assets/darbar.webp', alt:'Gulava Darbar Noir matte black cube perfume bottle',
-    desc:'Aventus ka gehra, raat wala roop — masalay, ananas aur garam amber. Pur-waqar aur der tak rehne wali khushbu.',
-    top:'Bergamot, Blackcurrant, Ginger', heart:'Pineapple, Cinnamon, Cardamom', base:'Amber, Musk, Vetiver',
-    topFeel:'Pehla spray bergamot aur adrak ki tez tazgi — foran jaan daar shuruaat.',
-    heartFeel:'Phir ananas ke saath daar-cheeni aur ilaichi ki garam mithaas khulti hai.',
-    baseFeel:'Aakhir mein amber aur musk ki gehri garmi reh jati hai, kapron par der tak.',
-    long:'8–10 ghante', sillage:'Strong', best:'Raat / Mehfil'
-  },
-  {
-    id:'gulraani', name:'Gul-e-Raani', cat:'Women', cats:['women'], badge:'Naya', badgeGold:false,
-    inspired:'Baccarat Rouge 540 inspired',
-    img:'assets/gulraani.webp', alt:'Gulava Gul-e-Raani deep red perfume bottle with oval black cap',
-    desc:'Kesar aur gulab ki shahi mithaas, peeche garam amber. Woh khushbu jo kamre mein aap se pehle daakhil hoti hai.',
-    top:'Saffron, Jasmine', heart:'Rose, Amberwood, Ambergris', base:'Amber, Musk, Cedarwood, Fir Resin',
-    topFeel:'Pehla spray kesar ki garam, shahi mithaas — jaise meethi hawa ka jhonka.',
-    heartFeel:'Phir gulab aur amber ki gehri, meethi khushbu khulti hai jo kamre bhar mein phail jati hai.',
-    baseFeel:'Aakhir mein garam amber aur musk reh jata hai, kapron aur baalon par agle din tak mehsoos hota hai.',
-    long:'8–10 ghante', sillage:'Strong', best:'Raat / Khaas mauqa'
-  },
-  {
-    id:'chandni', name:'Chandni', cat:'Women', cats:['women','unisex'], badge:'', badgeGold:false,
-    inspired:'Mega Mare inspired',
-    img:'assets/chandni.webp', alt:'Gulava Chandni purple perfume bottle with woven gold cap',
-    desc:'Samandar ki thandi hawa jaisi khushbu — namkeen, saaf aur pur-aitmaad. Garmi ke dinon ke liye behtareen.',
-    top:'Bergamot, Lemon', heart:'Seaweed, Marine Notes, Hedione', base:'Musk, Ambroxan, Cedarwood',
-    topFeel:'Pehla spray nimbu aur bergamot ki roshan tazgi — bilkul subah ki hawa jaisi.',
-    heartFeel:'Phir samandari hawa jaisi namkeen, saaf khushbu aati hai jo din bhar fresh rakhti hai.',
-    baseFeel:'Aakhir mein musk aur ambroxan ki naram safai reh jati hai, kapron par halki si.',
-    long:'7–9 ghante', sillage:'Strong', best:'Din / Garmi'
-  },
-  {
-    id:'shahi', name:'Shahi Bagh', cat:'Unisex', cats:['unisex'], badge:'', badgeGold:false,
-    inspired:'Fruity Oud inspired',
-    img:'assets/shahi.webp', alt:'Gulava Shahi Bagh amber perfume bottle with ornate gold ball cap',
-    desc:'Meethay phalon ki mithaas ke peeche gehri oud lakdi. Shahi, garam aur mehfil wali khushbu.',
-    top:'Fruity Notes, Saffron', heart:'Rose, Oud', base:'Amber, Musk, Vanilla',
-    topFeel:'Pehla spray meethay phalon aur kesar ki shahi mithaas deta hai.',
-    heartFeel:'Phir gulab ke saath oud ki gehri lakdi khulti hai — yehi is flavour ki jaan hai.',
-    baseFeel:'Aakhir mein amber, musk aur vanilla ki garam mithaas der tak rehti hai.',
-    long:'8–10 ghante', sillage:'Strong', best:'Mehfil / Raat'
-  },
-  {
-    id:'neela', name:'Neela Safar', cat:'Men', cats:['men','unisex'], badge:'', badgeGold:false,
-    inspired:'Blue Oud inspired',
-    img:'assets/neela.webp', alt:'Gulava Neela Safar deep blue perfume bottle',
-    desc:'Thandi neeli tazgi ke peeche gehri oud. Saaf shuruaat, shahi anjaam — din se raat tak chalti hai.',
-    top:'Bergamot, Mint, Grapefruit', heart:'Lavender, Oud, Spices', base:'Amber, Musk, Cedarwood',
-    topFeel:'Pehla spray thanda aur fresh — bergamot aur pudinay ki tazgi.',
-    heartFeel:'Phir lavender ke saath halki oud aur masala khulta hai, khushbu gehri ho jati hai.',
-    baseFeel:'Aakhir mein amber aur lakdi ki garam khushbu reh jati hai.',
-    long:'7–9 ghante', sillage:'Medium', best:'Roz / Shaam'
-  },
-  {
-    id:'mehfil', name:'Mehfil', cat:'Unisex', cats:['unisex'], badge:'', badgeGold:false,
-    inspired:'Ganymede inspired',
-    img:'assets/mehfil.webp', alt:'Gulava Mehfil amber perfume bottle with wide cap',
-    desc:'Halki chamray jaisi narmi, kesar aur saaf mineral tazgi. Alag, modern aur pur-sukoon khushbu.',
-    top:'Saffron, Mandarin', heart:'Violet Leaf, Suede', base:'Akigalawood, Musk',
-    topFeel:'Pehla spray kesar aur narangi ki naram, roshan tazgi deta hai.',
-    heartFeel:'Phir halki suede jaisi narmi aur saaf phoolon ki khushbu aati hai.',
-    baseFeel:'Aakhir mein lakdi aur musk ki saaf, modern khushbu der tak rehti hai.',
-    long:'7–9 ghante', sillage:'Medium', best:'Roz / Office'
-  },
-  {
-    id:'qahwa-raat', name:'Qahwa Raat', cat:'Unisex', cats:['unisex'], badge:'', badgeGold:false,
-    inspired:'Romantic Coffee inspired',
-    img:'assets/qahwa-raat.webp', alt:'Gulava Qahwa Raat black faceted perfume bottle',
-    desc:'Garam coffee, meethi vanilla aur halka masala — sardiyon ki raat aur qareebi mehfil ke liye.',
-    top:'Coffee, Cardamom', heart:'Rose, Vanilla, Cinnamon', base:'Amber, Musk, Tonka Bean',
-    topFeel:'Pehla spray garam coffee aur ilaichi ki khushbu — foran pur-sukoon ehsaas.',
-    heartFeel:'Phir gulab, vanilla aur daar-cheeni ki meethi garmi khulti hai.',
-    baseFeel:'Aakhir mein amber aur tonka ki naram mithaas kapron par der tak rehti hai.',
-    long:'7–9 ghante', sillage:'Medium', best:'Raat / Sardiyan'
-  },
-  {
-    id:'chamra-darbar', name:'Chamra Darbar', cat:'Unisex', cats:['unisex','men'], badge:'', badgeGold:false,
-    inspired:'Tuscan Leather inspired',
-    img:'assets/chamra-darbar.webp', alt:'Gulava Chamra Darbar black and red perfume bottle',
-    desc:'Gehra chamra, raspberry ki halki mithaas aur kesar. Mazboot, pur-waqar aur yaad rehne wali khushbu.',
-    top:'Raspberry, Saffron, Thyme', heart:'Leather, Jasmine', base:'Amber, Woody Notes',
-    topFeel:'Pehla spray raspberry aur kesar ki tez, meethi shuruaat deta hai.',
-    heartFeel:'Phir asal chamray ki gehri khushbu khulti hai — yehi is ki pehchan hai.',
-    baseFeel:'Aakhir mein amber aur lakdi ki garam khushbu der tak rehti hai.',
-    long:'8–10 ghante', sillage:'Strong', best:'Raat / Mehfil'
-  },
-  {
-    id:'raat-lahub', name:'Raat Lahub', cat:'Unisex', cats:['unisex'], badge:'', badgeGold:false,
-    inspired:'Hersh Lahub inspired',
-    img:'assets/raat-lahub.webp', alt:'Gulava Raat Lahub black perfume bottle with round ball cap',
-    desc:'Gehri raat wali garam khushbu — amber, masala aur musk. Sardiyon aur khaas mauqon ke liye.',
-    top:'Spices, Bergamot', heart:'Amber, Rose', base:'Musk, Oud, Vanilla',
-    topFeel:'Pehla spray garam masalay ki tez khushbu deta hai.',
-    heartFeel:'Phir amber aur gulab ki gehri mithaas khulti hai.',
-    baseFeel:'Aakhir mein musk, oud aur vanilla ki garam khushbu der tak rehti hai.',
-    long:'8–10 ghante', sillage:'Strong', best:'Raat / Sardiyan'
-  },
-  {
-    id:'chaandi-raat', name:'Chaandi Raat', cat:'Men', cats:['men'], badge:'', badgeGold:false,
-    inspired:'Thandi chaandi jaisi fresh khushbu',
-    img:'assets/chaandi-raat.webp', alt:'Gulava Chaandi Raat black perfume bottle with silver neck',
-    desc:'Kaali bottle, chaandi jaisi thandi tazgi. Saaf, modern aur roz-marra ke liye pur-aitmaad khushbu.',
-    top:'Bergamot, Mint, Lemon', heart:'Lavender, Geranium', base:'Musk, Cedarwood, Amber',
-    topFeel:'Pehla spray thanda aur saaf — bergamot aur pudinay ki tazgi.',
-    heartFeel:'Phir lavender ki pur-sukoon khushbu aati hai, na tez na halki.',
-    baseFeel:'Aakhir mein musk aur lakdi ki saaf khushbu kapron par rehti hai.',
-    long:'6–8 ghante', sillage:'Medium', best:'Roz / Office'
-  }
-];
-var VIDEOS = [
-  { id:'darbar', src:'assets/video-darbar.mp4', poster:'assets/poster-darbar.jpg', caption:'Subah ke 2 spray, shaam tak fresh', scent:'Darbar Noir' },
-  { id:'shahi', src:'assets/video-shahi.mp4', poster:'assets/poster-shahi.jpg', caption:'Mehfil mein sab poochte hain, kya lagaya hai?', scent:'Shahi Bagh' },
-  { id:'gulraani', src:'assets/video-gulraani.mp4', poster:'assets/poster-gulraani.jpg', caption:'Gulab aur kesar ki shahi khushbu', scent:'Gul-e-Raani' },
-  { id:'mehfil', src:'assets/video-mehfil.mp4', poster:'assets/poster-mehfil.jpg', caption:'Oud ki gehri, pur-sukoon khushbu', scent:'Mehfil Oud' }
-];
-var FAQS = [
-  ['Kya ye original designer perfume hai?','Nahi — Gulava inspired perfumes hain. Khushbu ka profile mashhoor designer scents se inspired hai, lekin bottle, naam aur blend humara apna hai. Isi liye qeemat Rs. 2,499 se shuru hai, Rs. 40,000 nahi.'],
-  ['50ml aur 100ml mein kya farq hai?','Khushbu aur strength bilkul ek jaisi hai, sirf size ka farq hai. 50ml Rs. 2,499 ki hai, 100ml Rs. 4,500 ki — roz istemal karne walon ke liye 100ml zyada value deti hai aur shipping bhi free ho jati hai.'],
-  ['Longevity kitni hai?','Har scent 6 se 12 ghante tak rehta hai, skin aur mausam par depend karta hai. Kapron par khushbu aur zyada dair rehti hai. Har product ki tafseel mein us scent ki longevity likhi hai.'],
-  ['Free tester ka kya matlab hai?','Har order ke saath usi scent ka 2ml tester free milta hai. Pehle tester spray karein — agar pasand na aaye to sealed bottle wapas kar dein. Bottle kholne ki zaroorat hi nahi.'],
-  ['Payment kaise karni hai?','Cash on Delivery. Advance koi nahi. Parcel milne par rider ko payment karein.'],
-  ['Delivery charges kitne hain?','Rs. 3,000 se upar ke order par shipping bilkul free hai — ek 100ml bottle ya do 50ml bottles par free ho jati hai. Us se kam par Rs. 250 delivery charge hai.'],
-  ['Delivery kitne din mein milti hai?','Lahore mein aam tor par 1–2 din, baqi shehron mein 2–4 din. Order WhatsApp par confirm hote hi parcel dispatch kar diya jata hai.'],
-  ['Agar bottle tooti hui mile to?','Parcel kholte hue video bana lein aur WhatsApp par bhej dein — tooti ya leak bottle free replace ho gi.']
-];
-
-function money(n){ return 'Rs. ' + n.toLocaleString('en-PK'); }
-function byId(id){ return PRODUCTS.filter(function(p){ return p.id === id; })[0] || PRODUCTS[0]; }
-
-/* product cards — price range + hover Add to Cart */
-var grid = document.getElementById('grid');
-grid.innerHTML = PRODUCTS.map(function(p){
-  return '<article class="card" data-cats="'+p.cats.join(' ')+'" data-detail="'+p.id+'">'
-    + '<div class="card-media">'
-    +   (p.badge ? '<span class="badge'+(p.badgeGold?' gold':'')+'">'+p.badge+'</span>' : '')
-    +   '<button class="card-img" data-detail="'+p.id+'" aria-label="'+p.name+' ki tafseel dekhein">'
-    +     '<img src="'+p.img+'" alt="'+p.alt+'" loading="lazy">'
-    +   '</button>'
-    +   '<div class="card-actions">'
-    +     '<button class="btn add" data-add="'+p.id+'">Add to Cart</button>'
-    +     '<a class="btn wa wa-btn" href="'+waLink(cardMessage(p))+'" target="_blank" rel="noopener noreferrer" aria-label="'+p.name+' WhatsApp par order karein">'+WA_ICON+'</a>'
-    +   '</div>'
-    + '</div>'
-    + '<div class="card-body">'
-    +   '<div class="card-cat">'+p.cat+'</div>'
-    +   '<button class="card-name" data-detail="'+p.id+'">'+p.name+'</button>'
-    +   '<div class="inspired">'+p.inspired+'</div>'
-    +   '<div class="card-price">'
-    +     '<span class="price-range">'+money(PRICES['50'])+' <span class="dash">–</span> '+PRICES['100'].toLocaleString('en-PK')+'</span>'
-    +     '<span class="price-size">50ml – 100ml</span>'
-    +   '</div>'
-    +   '<div class="card-actions-mobile">'
-    +     '<button class="btn add" data-add="'+p.id+'">Add to Cart</button>'
-    +     '<a class="btn wa wa-btn" href="'+waLink(cardMessage(p))+'" target="_blank" rel="noopener noreferrer" aria-label="'+p.name+' WhatsApp par order karein">'+WA_ICON+'</a>'
-    +   '</div>'
-    + '</div></article>';
-}).join('');
-
-/* video cards */
-document.getElementById('vgrid').innerHTML = VIDEOS.map(function(v){
-  return '<article class="vcard">'
-    + '<button class="vwrap" data-video aria-label="Video chalain: '+v.caption+'">'
-    +   '<video src="'+v.src+'" poster="'+v.poster+'" preload="none" playsinline loop muted></video>'
-    +   '<span class="vplay"></span><span class="vdur">0:06</span>'
-    + '</button>'
-    + '<div class="vinfo"><p>'+v.caption+'</p>'
-    +   '<div class="vrow"><span class="vscent">'+v.scent+'</span>'
-    +   '<button class="vlink" data-detail="'+v.id+'">Dekhein →</button></div>'
-    + '</div></article>';
-}).join('');
-document.querySelectorAll('[data-video]').forEach(function(wrap){
-  var vid = wrap.querySelector('video');
-  wrap.addEventListener('click', function(){
-    if(vid.paused){
-      document.querySelectorAll('[data-video] video').forEach(function(o){
-        if(o !== vid){ o.pause(); o.closest('[data-video]').classList.remove('playing'); }
-      });
-      vid.play();
-      wrap.classList.add('playing');
-      wrap.setAttribute('aria-label','Video rokein');
-    } else {
-      vid.pause();
-      wrap.classList.remove('playing');
-      wrap.setAttribute('aria-label','Video chalain');
-    }
-  });
-});
-
-/* FAQ */
-document.getElementById('faqList').innerHTML = FAQS.map(function(f){
-  return '<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>'+f[0]+'</span><span class="plus">+</span></button>'
-       + '<div class="faq-a">'+f[1]+'</div></div>';
-}).join('');
-document.querySelectorAll('.faq-q').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var item = btn.parentElement, open = item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(function(i){
-      i.classList.remove('open'); i.querySelector('.faq-q').setAttribute('aria-expanded','false');
-    });
-    if(!open){ item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
-  });
-});
-
-/* category filter */
-var tabs = document.querySelectorAll('.tab');
-function setCat(cat){
-  tabs.forEach(function(t){ t.classList.toggle('active', t.dataset.cat === cat); });
-  document.querySelectorAll('.card').forEach(function(c){
-    c.style.display = (cat === 'all' || c.dataset.cats.split(' ').indexOf(cat) > -1) ? '' : 'none';
-  });
-}
-tabs.forEach(function(t){ t.addEventListener('click', function(){ setCat(t.dataset.cat); }); });
-document.querySelectorAll('[data-cat-link]').forEach(function(a){
-  a.addEventListener('click', function(){ setCat(a.dataset.catLink); closeDrawer(); });
-});
-
-/* hamburger */
-var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
-function closeDrawer(){ drawer.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
-burger.addEventListener('click', function(){
-  var open = drawer.classList.toggle('open');
-  burger.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-});
-drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
-
-/* overlays */
-var detailOverlay = document.getElementById('detailOverlay');
-var cartOverlay = document.getElementById('cartOverlay');
-function openOverlay(el){
-  [detailOverlay, cartOverlay, document.getElementById('waOverlay'), document.getElementById('articleOverlay')].forEach(function(o){ if(o) o.classList.remove('open'); });
-  el.classList.add('open');
-  el.scrollTop = 0;
-  document.body.style.overflow = 'hidden';
-}
-function closeOverlays(){
-  [detailOverlay, cartOverlay, document.getElementById('waOverlay'), document.getElementById('articleOverlay')].forEach(function(o){ if(o) o.classList.remove('open'); });
-  document.body.style.overflow = '';
-}
-
-/* product detail */
-var current = PRODUCTS[0], qty = 1, size = '50';
-function totalsFor(sub){
-  var ship = sub >= FREE_OVER ? 0 : SHIP;
-  return { sub:sub, ship:ship, total:sub + ship };
-}
-function renderSummary(){
-  var t = totalsFor(PRICES[size] * qty);
-  document.getElementById('qOut').textContent = qty;
-  document.getElementById('summary').innerHTML =
-      '<div><span>'+current.name+' '+size+'ml × '+qty+'</span><span>'+money(t.sub)+'</span></div>'
-    + '<div><span>Free 2ml tester</span><span class="free">FREE</span></div>'
-    + '<div><span>Delivery</span>'+(t.ship===0 ? '<span class="free">FREE</span>' : '<span>'+money(t.ship)+'</span>')+'</div>'
-    + '<div class="total"><span>COD par dene hain</span><span>'+money(t.total)+'</span></div>';
-  document.getElementById('mOrder').href = waLink(singleMessage(current.id, size, qty));
-  document.getElementById('shipNote').innerHTML = t.ship === 0
-    ? '<b>Shipping free ho gayi</b> — Rs. 3,000 se upar'
-    : '100ml lein ya ek aur bottle, <b>shipping free</b> ho jaye gi';
-}
-function openDetail(id){
-  current = byId(id);
-  qty = 1; size = '50';
-  document.querySelectorAll('.size-btn').forEach(function(b){
-    b.classList.toggle('active', b.dataset.size === size);
-  });
-  var img = document.getElementById('mImg');
-  img.src = current.img; img.alt = current.alt;
-  document.getElementById('mCat').textContent = current.cat + ' · 50ml / 100ml';
-  document.getElementById('mName').textContent = current.name;
-  document.getElementById('mInspired').textContent = current.inspired;
-  document.getElementById('mDesc').textContent = current.desc;
-  document.getElementById('mTop').textContent = current.top;
-  document.getElementById('mHeart').textContent = current.heart;
-  document.getElementById('mBase').textContent = current.base;
-  document.getElementById('mTopFeel').textContent = current.topFeel;
-  document.getElementById('mHeartFeel').textContent = current.heartFeel;
-  document.getElementById('mBaseFeel').textContent = current.baseFeel;
-  document.getElementById('mLong').textContent = current.long;
-  document.getElementById('mSillage').textContent = current.sillage;
-  document.getElementById('mBest').textContent = current.best;
-  renderSummary();
-  openOverlay(detailOverlay);
-}
-document.querySelectorAll('.size-btn').forEach(function(b){
-  b.addEventListener('click', function(){
-    size = b.dataset.size;
-    document.querySelectorAll('.size-btn').forEach(function(x){ x.classList.toggle('active', x === b); });
-    renderSummary();
-  });
-});
-document.getElementById('qMinus').addEventListener('click', function(){ if(qty>1){ qty--; renderSummary(); } });
-document.getElementById('qPlus').addEventListener('click', function(){ if(qty<10){ qty++; renderSummary(); } });
-
-/* cart */
-var cart = [];
-function cartCountTotal(){ return cart.reduce(function(s,i){ return s + i.qty; }, 0); }
-function cartSubtotal(){ return cart.reduce(function(s,i){ return s + PRICES[i.size] * i.qty; }, 0); }
-function renderCart(){
-  var badge = document.getElementById('cartCount');
-  var n = cartCountTotal();
-  badge.textContent = n;
-  badge.classList.toggle('show', n > 0);
-  var bnBadge = document.getElementById('bnCount');
-  bnBadge.textContent = n;
-  bnBadge.classList.toggle('show', n > 0);
-  var box = document.getElementById('cartItems');
-  var sum = document.getElementById('cartSummary');
-  var orderBtn = document.getElementById('cartOrder');
-  if(!cart.length){
-    box.innerHTML = '<div class="cart-empty"><span class="serif">Cart khaali hai</span>Apna pasandeeda scent chunein aur Add to Cart karein.</div>';
-    sum.style.display = 'none';
-    orderBtn.style.display = 'none';
-    return;
-  }
-  sum.style.display = '';
-  orderBtn.style.display = '';
-  box.innerHTML = cart.map(function(i, idx){
-    var p = byId(i.id);
-    return '<div class="cart-item">'
-      + '<img src="'+p.img+'" alt="'+p.alt+'">'
-      + '<div class="ci-info"><b>'+p.name+'</b><small>'+i.size+'ml · '+money(PRICES[i.size])+' · free tester shamil</small>'
-      +   '<div class="ci-line">'
-      +     '<span class="ci-qty"><button data-cart-minus="'+idx+'" aria-label="Kam karein">−</button><output>'+i.qty+'</output><button data-cart-plus="'+idx+'" aria-label="Zyada karein">+</button></span>'
-      +     '<span class="ci-total">'+money(PRICES[i.size] * i.qty)+'</span>'
-      +   '</div>'
-      +   '<button class="ci-remove" data-cart-remove="'+idx+'">Hatayein</button>'
-      + '</div></div>';
-  }).join('');
-  var t = totalsFor(cartSubtotal());
-  sum.innerHTML =
-      '<div><span>Subtotal ('+n+' bottle'+(n>1?'s':'')+')</span><span>'+money(t.sub)+'</span></div>'
-    + '<div><span>Free 2ml tester</span><span class="free">FREE</span></div>'
-    + '<div><span>Delivery</span>'+(t.ship===0 ? '<span class="free">FREE</span>' : '<span>'+money(t.ship)+'</span>')+'</div>'
-    + '<div class="total"><span>COD par dene hain</span><span>'+money(t.total)+'</span></div>';
-  orderBtn.href = waLink(cartMessage());
-}
-function addToCart(id, sz, q){
-  var found = cart.filter(function(i){ return i.id === id && i.size === sz; })[0];
-  if(found) found.qty = Math.min(10, found.qty + q);
-  else cart.push({ id:id, size:sz, qty:q });
-  renderCart();
-  openOverlay(cartOverlay);
-}
-function openCart(){
-  renderCart();
-  openOverlay(cartOverlay);
-}
-document.getElementById('cartBtn').addEventListener('click', openCart);
-document.getElementById('bnCart').addEventListener('click', openCart);
-document.getElementById('mAdd').addEventListener('click', function(){
-  addToCart(current.id, size, qty);
-});
-
-/* WhatsApp order — asal wajah ye thi: wa.me / api.whatsapp.com dono
-   X-Frame-Options: DENY bhejte hain, yani ye page kisi iframe ke andar load
-   honay se mana karta hai. Muse app page ko iframe mein dikhati hai, is liye
-   bina target wala link tap par kuch nahi karta tha / "not available" aata tha.
-   Hal: har WhatsApp link api.whatsapp.com par hai aur target="_blank" hai, aur
-   mobile / iframe mein tap par in-page order sheet khulti hai (neeche dekhein)
-   jahan se WhatsApp link, share sheet, message copy aur number copy — chaaron
-   raste milte hain, taake app na khulne par bhi order rukay nahi.
-   Number format check: 923214650552 = 92 (Pakistan) + 3214650552, aagay 0 ya +
-   nahi — WhatsApp ke liye bilkul durust format hai.
-   Message tayyar milta hai: perfume, inspired line, size, qeemat, delivery, total */
-function waLink(message){
-  return 'https://api.whatsapp.com/send?phone=' + WA_NUMBER + '&text=' + encodeURIComponent(message);
-}
-
-/* WhatsApp tap — Muse app page ko sandboxed iframe mein dikhati hai: wahan
-   whatsapp:// scheme aur window.top navigation block ho jate hain, aur dair se
-   khulne wala window.open popup-blocker rok deta hai (phone par tap par kuch
-   nahi hota tha). Is liye har WhatsApp tap par pehle in-page order sheet
-   khulti hai jo hamesha chalti hai: asal WhatsApp link (target=_blank, koi JS
-   rok nahi), phone ki share sheet, order message copy, aur number copy. */
-var IS_MOBILE_OS = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-var IN_IFRAME = false;
-try{ IN_IFRAME = window.self !== window.top; }catch(err){ IN_IFRAME = true; }
-var waOverlay = document.getElementById('waOverlay');
-var waCurrentText = '';
-var toastTimer = null;
-function showToast(msg){
-  var t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 3400);
-}
-function copyText(text, okMsg){
-  function fallback(){
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly','');
-    ta.style.position = 'fixed'; ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select(); ta.setSelectionRange(0, text.length);
-    var done = false;
-    try{ done = document.execCommand('copy'); }catch(err){}
-    document.body.removeChild(ta);
-    if(done){ showToast(okMsg); }
-    else{
-      var pre = document.getElementById('waMsgPreview');
-      var range = document.createRange(); range.selectNodeContents(pre);
-      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
-      showToast('Message select kar liya hai — copy karke WhatsApp mein paste kar dein.');
-    }
-  }
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, fallback);
-  } else { fallback(); }
-}
-function openWaSheet(apiUrl){
-  var text = '';
-  try{ text = new URL(apiUrl).searchParams.get('text') || ''; }catch(err){}
-  waCurrentText = text;
-  document.getElementById('waOpen').href = apiUrl;
-  document.getElementById('waMsgPreview').textContent = text;
-  openOverlay(waOverlay);
-}
-document.addEventListener('click', function(e){
-  var a = e.target.closest('a[href*="api.whatsapp.com/send"]');
-  if(!a || a.id === 'waOpen') return; /* sheet wala asal link bina rok ke chale */
-  /* har haal mein sheet pehle: webview ka UA/iframe pehchan bharosay ke qabil
-     nahi, aur sheet ke andar asal WhatsApp link bhi maujood hai */
-  e.preventDefault();
-  openWaSheet(a.href);
-});
-document.getElementById('waCopyMsg').addEventListener('click', function(){
-  copyText(waCurrentText, 'Order message copy ho gaya — WhatsApp mein 0321-4650552 par paste kar dein.');
-});
-document.getElementById('waCopyNum').addEventListener('click', function(){
-  copyText('03214650552', 'Number copy ho gaya: 0321-4650552');
-});
-document.getElementById('waShare').addEventListener('click', function(){
-  var shareText = waCurrentText + '\n\nWhatsApp number: 0321-4650552';
-  if(navigator.share){
-    navigator.share({ title:'Gulava Order', text: shareText }).catch(function(err){
-      if(err && err.name === 'AbortError') return;
-      copyText(shareText, 'Share nahi khula — message copy kar diya hai, WhatsApp mein paste kar dein.');
-    });
-  } else {
-    copyText(shareText, 'Message copy ho gaya — WhatsApp mein 0321-4650552 par paste kar dein.');
-  }
-});
-
-/* aam WhatsApp button (bottom nav, hero, header, final) — scent select nahi, madad ka message */
-function helpMessage(){
-  return 'Assalam o Alaikum! Mujhe Gulava perfume lene mein madad chahiye.\n\n'
-    + 'Mujhe samajh nahi aa raha ke kaun sa scent mere liye behtar rahe ga. Baraye meharbani guide kar dein:\n'
-    + '- Men, women ya unisex — kaun sa scent munasib rahe ga?\n'
-    + '- Din ke istemal ke liye ya raat / mehfil ke liye?\n'
-    + '- Size kaun sa loon: 50ml (' + money(PRICES['50']) + ') ya 100ml (' + money(PRICES['100']) + ')?\n\n'
-    + 'Cash on Delivery, free 2ml tester aur delivery charges ki tafseel bhi bata dein.\n\n'
-    + 'Naam: \nSheher: ';
-}
-
-/* listing card ka WhatsApp button — usi perfume ka naam, inspired line, dono size aur qeemat */
-function cardMessage(p){
-  var t50 = totalsFor(PRICES['50']), t100 = totalsFor(PRICES['100']);
-  return 'Assalam o Alaikum! Mujhe Gulava ka ye perfume order karna hai.\n\n'
-    + 'Perfume: ' + p.name + '\n'
-    + 'Inspired: ' + p.inspired + '\n'
-    + 'Category: ' + p.cat + '\n\n'
-    + 'Size aur qeemat:\n'
-    + '- 50ml — ' + money(PRICES['50']) + ' (delivery ' + (t50.ship === 0 ? 'FREE' : money(t50.ship)) + ', COD total ' + money(t50.total) + ')\n'
-    + '- 100ml — ' + money(PRICES['100']) + ' (delivery ' + (t100.ship === 0 ? 'FREE' : money(t100.ship)) + ', COD total ' + money(t100.total) + ')\n\n'
-    + 'Baraye meharbani mujh se size confirm kar lein: 50ml ya 100ml.\n'
-    + 'Free 2ml tester bhi shamil karein.'
-    + ADDRESS_LINES;
-}
-
-/* detail page se order — select kiya gaya size aur quantity, inspired line ke saath */
-function singleMessage(id, sz, q){
-  var p = byId(id);
-  var t = totalsFor(PRICES[sz] * q);
-  return 'Assalam o Alaikum! Mujhe Gulava ka ye perfume order karna hai.\n\n'
-    + 'Perfume: ' + p.name + '\n'
-    + 'Inspired: ' + p.inspired + '\n'
-    + 'Category: ' + p.cat + '\n'
-    + 'Size: ' + sz + 'ml\n'
-    + 'Quantity: ' + q + '\n'
-    + 'Qeemat: ' + money(PRICES[sz]) + ' x ' + q + ' = ' + money(t.sub) + '\n'
-    + 'Delivery: ' + (t.ship === 0 ? 'FREE' : money(t.ship)) + '\n'
-    + 'Total (COD): ' + money(t.total) + '\n'
-    + 'Free 2ml tester bhi shamil karein.'
-    + ADDRESS_LINES;
-}
-
-/* cart se order — har item ka naam, inspired line, size, quantity, qeemat aur total */
-function cartMessage(){
-  var t = totalsFor(cartSubtotal());
-  var items = cart.map(function(i, idx){
-    var p = byId(i.id);
-    return (idx + 1) + '. ' + p.name + '\n'
-      + '   Inspired: ' + p.inspired + '\n'
-      + '   Size: ' + i.size + 'ml | Quantity: ' + i.qty + '\n'
-      + '   Qeemat: ' + money(PRICES[i.size]) + ' x ' + i.qty + ' = ' + money(PRICES[i.size] * i.qty);
-  }).join('\n\n');
-  return 'Assalam o Alaikum! Mujhe Gulava se ye order karna hai.\n\n'
-    + items + '\n\n'
-    + 'Subtotal: ' + money(t.sub) + '\n'
-    + 'Delivery: ' + (t.ship === 0 ? 'FREE' : money(t.ship)) + '\n'
-    + 'Total (COD): ' + money(t.total) + '\n'
-    + 'Free 2ml tester har bottle ke saath shamil karein.'
-    + ADDRESS_LINES;
-}
-
-/* aam WhatsApp links par poora madad wala message laga dein */
-document.querySelectorAll('[data-help]').forEach(function(a){
-  a.href = waLink(helpMessage());
-});
-
-document.addEventListener('click', function(e){
-  var cm = e.target.closest('[data-cart-minus]');
-  if(cm){ var i1 = +cm.dataset.cartMinus; if(cart[i1].qty > 1) cart[i1].qty--; renderCart(); return; }
-  var cp = e.target.closest('[data-cart-plus]');
-  if(cp){ var i2 = +cp.dataset.cartPlus; if(cart[i2].qty < 10) cart[i2].qty++; renderCart(); return; }
-  var cr = e.target.closest('[data-cart-remove]');
-  if(cr){ cart.splice(+cr.dataset.cartRemove, 1); renderCart(); return; }
-  var add = e.target.closest('[data-add]');
-  if(add){ addToCart(add.dataset.add, '50', 1); return; }
-  if(e.target.closest('a')) return;
-  var d = e.target.closest('[data-detail]');
-  if(d){ openDetail(d.dataset.detail); return; }
-  if(e.target.closest('[data-close]') || e.target.classList.contains('overlay')){
-    closeOverlays();
-  }
-});
-document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape'){ closeOverlays(); closeDrawer(); }
-});
-
-/* bottom nav: Home / Shop active state */
-var bnHome = document.querySelector('[data-bn="home"]');
-var bnShop = document.querySelector('[data-bn="shop"]');
-function bnSpy(){
-  var inShop = window.scrollY > document.getElementById('shop').offsetTop - 260;
-  bnHome.classList.toggle('active', !inShop);
-  bnShop.classList.toggle('active', inShop);
-}
-window.addEventListener('scroll', bnSpy, { passive:true });
-bnSpy();
-
-/* ===== BLOG =====
-   Naya article daalna ho to ARTICLES mein ek aur entry add kar dein:
-   cat (Lasting Tips / Notes Guide / Men Guide / Women Guide / Season Guide),
-   title (SEO heading), excerpt, img, mins, aur body ke sections (h + p / list). */
-var ARTICLES = [
-  {
-    id:'perfume-lasting-tips', cat:'Lasting Tips',
-    title:'Perfume Lasting Tips: Khushbu Der Tak Kaise Rakhein?',
-    excerpt:'Sahi jagah spray, moisturizer ka raaz, aur woh ghaltiyan jo khushbu ko jaldi khatam kar deti hain — 6 se 10 ghante lasting ke asaan tareeqay.',
-    img:'assets/subah-darbar.webp', alt:'Gulava Subah Darbar perfume bottle', mins:'4 min read',
-    lead:'Aksar log kehte hain perfume acha hai magar lasting kam hai. Sach ye hai ke lasting ka aadha raaz perfume mein hai aur aadha lagane ke tareeqay mein. Ye tips apnayein, wahi bottle aap ko pehle se zyada der tak khushbu de gi.',
-    sections:[
-      {h:'1. Pulse Points Par Spray Karein', p:['Gardan ke dono taraf, kalaiyon par aur kaanon ke peeche — ye woh jaghein hain jahan jism ki garmi khushbu ko aahista aahista hawa mein phailati hai. Kapron par halka spray lasting ko aur barha deta hai, khaas tor par base notes kapron par der tak rehte hain.']},
-      {h:'2. Moisturizer Pehle, Perfume Baad Mein', p:['Khushk jild khushbu ko jaldi soak kar leti hai. Spray se pehle bina khushbu wala moisturizer ya halki si vaseline pulse points par lagayein — khushbu jild par zyada der tikti hai.']},
-      {h:'3. Kalaiyan Ragrein Mat', list:['Spray ke baad kalaiyan aapas mein ragarne se top notes toot jate hain aur khushbu jaldi halki par jati hai.','Bas spray karein aur khushk honay dein — yehi sab se bari ghalti hai jo log roz karte hain.']},
-      {h:'4. Sahi Waqt Aur Sahi Miqdaar', p:['Nahaane ke baad garam jild par spray sab se behtar kaam karta hai. Roz ke istemal ke liye 3 se 5 spray kaafi hain; mehfil ke liye 5 se 7. Zyada spray lasting nahi barhata, sirf tez kar deta hai.']},
-      {h:'5. Bottle Ko Sahi Jagah Rakhein', p:['Dhoop aur garmi perfume ki sab se bari dushman hain. Bottle ko thandi, andheri jagah — almari ya drawer mein rakhein, bathroom ki nami se door. Is se khushbu saalon tak asal rehti hai.']}
-    ]
-  },
-  {
-    id:'perfume-notes-guide', cat:'Notes Guide',
-    title:'Perfume Notes Guide: Top, Heart Aur Base Notes Kya Hote Hain?',
-    excerpt:'Har perfume teen hison mein khulta hai. Notes samajh lein to bottle khareedne se pehle hi pata chal jaye ga ke khushbu aap ke liye hai ya nahi.',
-    img:'assets/gulraani.webp', alt:'Gulava Gul-e-Raani deep red perfume bottle', mins:'5 min read',
-    lead:'Jab aap perfume spray karte hain to pehli khushbu aur do ghante baad ki khushbu ek jaisi nahi hoti. Yehi safar teen hison mein hota hai — top, heart aur base notes. Inhein samajhna sahi scent chunne ki pehli seedhi hai.',
-    sections:[
-      {h:'Top Notes: Pehli Pehchan (15–30 Minute)', p:['Ye woh khushbu hai jo spray karte hi aati hai — aam tor par bergamot, nimbu, ananas jaisi taaza aur halki cheezein. Top notes tawajjo kheenchti hain magar sab se pehle khatam bhi ho jati hain, is liye sirf pehle spray par faisla na karein.']},
-      {h:'Heart Notes: Asal Kirdaar (2–4 Ghante)', p:['Top ke baad heart notes khulti hain — gulab, jasmine, lavender, masalay. Ye perfume ka asal dil hai aur yehi tay karta hai ke khushbu phoolon wali hai, meethi hai ya masalay-daar.']},
-      {h:'Base Notes: Der Tak Rehne Wali Khushbu', list:['Musk, amber, oud, vanilla, lakdi — ye sab se gehri aur der tak rehne wali notes hain.','Kapron par agle din jo halki khushbu reh jati hai, woh base notes hi hoti hain.','Lasting zyada chahiye to base notes mein amber, musk ya oud wala scent chunein.']},
-      {h:'Notes Parh Kar Scent Kaise Chunein?', p:['Taazgi chahiye to citrus top notes dekhein, shahi aur meethi khushbu ke liye kesar, gulab aur amber, aur gehra mardana andaaz chahiye to lakdi, chamra aur oud. Gulava ke har scent ki detail mein teeno notes likhe hain taake aap soonghne se pehle samajh sakein.']}
-    ]
-  },
-  {
-    id:'men-perfume-guide', cat:'Men Guide',
-    title:'Men Perfume Guide: Office, Mehfil Aur Roz Ke Liye Sahi Scent',
-    excerpt:'Office ke liye saaf aur halki, mehfil ke liye bold aur gehri — mardon ke liye har mauqe ka sahi perfume chunne ki mukammal guide.',
-    img:'assets/thanda-safar.webp', alt:'Gulava Thanda Safar perfume bottle', mins:'4 min read',
-    lead:'Ek hi perfume har jagah nahi chalta. Office mein jo khushbu professional lagti hai, wohi raat ki mehfil mein halki par sakti hai. Mauqe ke hisaab se scent chunna hi asal style hai.',
-    sections:[
-      {h:'Office Ke Liye: Saaf Aur Pur-Aitmaad', p:['Office mein halki, saaf khushbu behtareen hai — bergamot, musk aur halki lakdi wale scents. Subah Darbar jaisa scent subah spray karein to shaam tak saaf mehsoos hota hai, baghair kisi ko tang kiye.']},
-      {h:'Mehfil Aur Raat Ke Liye: Bold Aur Gehra', p:['Raat ko amber, oud, chamra aur masalay wale scents numaya hote hain. Taj Bagh ya Darbar Noir jaisi khushbu kamre mein aap ki pehchan ban jati hai aur der tak rehti hai.']},
-      {h:'Garmi Mein Fresh, Sardi Mein Garam', list:['Garmi: citrus aur aquatic notes — Thanda Safar, Chandni jaisi taazgi.','Sardi: garam aur meethi notes — amber, vanilla, oud.','Barish ke mausam mein halki masalay-daar khushbu khoob chalti hai.']},
-      {h:'Kitne Spray Kaafi Hain?', p:['Office ke liye 3 spray, mehfil ke liye 5. Yaad rakhein, maqsad ye hai ke qareeb aane par khushbu mehsoos ho — poora kamra bharna zaroori nahi.']}
-    ]
-  },
-  {
-    id:'women-perfume-guide', cat:'Women Guide',
-    title:'Women Perfume Guide: Phool, Mithaas Ya Taazgi — Aap Ke Liye Kya Sahi Hai?',
-    excerpt:'Gulab aur kesar ki shahi mithaas se lekar samandari taazgi tak — khawateen ke liye scent chunne ki asaan aur mukammal guide.',
-    img:'assets/chandni.webp', alt:'Gulava Chandni purple perfume bottle', mins:'4 min read',
-    lead:'Har khushbu har shakhsiyat par alag lagti hai. Kuch khawateen ko phoolon ki narmi pasand hai, kuch ko meethi shahi khushbu, aur kuch ko saaf taazgi. Apna andaaz pehchanein, scent khud mil jaye ga.',
-    sections:[
-      {h:'Shahi Aur Meethi Khushbu Pasand Hai?', p:['Kesar, gulab aur amber wale scents raat aur khaas mauqon ke liye behtareen hain. Gul-e-Raani jaisi khushbu kamre mein aap se pehle daakhil hoti hai aur kapron par agle din tak rehti hai.']},
-      {h:'Roz Ke Liye Halki Aur Saaf', p:['Din bhar ke istemal ke liye citrus, marine aur halke phoolon wale scents sahi rehte hain. Chandni jaisi samandari taazgi garmi mein bhi fresh rakhti hai aur office ya university ke liye perfect hai.']},
-      {h:'Baalon Aur Kapron Par Khushbu', list:['Baalon par seedha spray na karein, alcohol baalon ko khushk karta hai — brush par spray karke baalon mein pherein.','Dupatte aur kapron par halka spray lasting ko dugna kar deta hai.','Kalai aur gardan ke saath kohni ke andar wali jagah bhi achi pulse point hai.']},
-      {h:'Tester Se Pehle Check Karein', p:['Har jild par khushbu thodi alag khulti hai. Isi liye Gulava har order ke saath free 2ml tester deta hai — pehle tester spray karein, pasand aaye to sealed bottle kholein.']}
-    ]
-  },
-  {
-    id:'season-perfume-guide', cat:'Season Guide',
-    title:'Season Guide: Garmi Mein Kaun Sa Perfume, Sardi Mein Kaun Sa?',
-    excerpt:'Pakistan ki garmi mein tez khushbu bojh ban jati hai aur sardi mein halki khushbu ghayab. Har season ke liye sahi notes ki guide.',
-    img:'assets/taj-bagh.webp', alt:'Gulava Taj Bagh deep red perfume bottle', mins:'4 min read',
-    lead:'Mausam khushbu ka andaaz badal deta hai. Garmi mein jild garam hoti hai to perfume tez phailta hai; sardi mein wahi khushbu dab jati hai. Season ke hisaab se scent badalna samajhdari hai.',
-    sections:[
-      {h:'Garmi (May–September): Taaza Aur Halka', p:['Bergamot, nimbu, marine aur halke phoolon wale scents garmi mein behtareen chalte hain. Thanda Safar aur Chandni jaisi khushbu paseene ke saath bhi saaf rehti hai. Tez meethi khushbu garmi mein bhaari lag sakti hai, miqdaar kam rakhein.']},
-      {h:'Sardi (November–February): Garam Aur Gehra', p:['Sardi mein amber, oud, vanilla, kesar aur masalay wale scents khoob khilte hain. Gul-e-Raani, Darbar Noir aur Qahwa Raat jaisi garam khushbu coat aur sweater par der tak rehti hai.']},
-      {h:'Bahaar Aur Khizaan: Darmiyana Rasta', list:['Phoolon wale aur halke meethay scents in mausamon ke liye perfect hain.','Din mein fresh, raat ko thoda gehra scent — dono chal sakte hain.','Unisex scents jaise Shahi Bagh har season mein asaani se chalte hain.']},
-      {h:'Ek Bottle Ya Do?', p:['Agar budget ijazat de to ek fresh scent garmi ke liye aur ek garam scent sardi ke liye rakhein. 50ml ki do bottles saal bhar ke liye kaafi hoti hain aur har mausam mein aap ki khushbu sahi rehti hai.']}
-    ]
-  },
-  {
-    id:'longevity-sillage-guide', cat:'Notes Guide',
-    title:'Longevity Aur Sillage: Perfume Ki Lasting Aur Phailao Mein Kya Farq Hai?',
-    excerpt:'Kuch perfumes der tak rehte hain magar qareeb se mehsoos hote hain, kuch kamre bhar mein phailte hain. Dono ka farq samjhein, sahi scent chunein.',
-    img:'assets/shahi-scene.webp', alt:'Gulava Shahi Bagh bottle among deep red roses', mins:'3 min read',
-    lead:'Perfume ki duniya mein do lafz sab se zyada sunne ko milte hain — longevity aur sillage. Dono alag cheezein hain, aur inhein samajhne se aap ki khareed kabhi ghalat nahi hogi.',
-    sections:[
-      {h:'Longevity: Khushbu Kitni Der Rehti Hai?', p:['Longevity ka matlab hai spray ke baad khushbu kitne ghante mehsoos hoti hai. Halke citrus scents aam tor par 4–6 ghante, jabke amber, oud aur musk wale scents 8–10 ghante tak rehte hain. Gulava ke har scent par longevity likhi hai.']},
-      {h:'Sillage: Khushbu Kitni Door Tak Phailti Hai?', p:['Sillage woh khushbu ka nishaan hai jo aap ke guzarne ke baad hawa mein reh jata hai. Strong sillage mehfil mein numaya karta hai, magar office mein medium sillage zyada munasib hai.']},
-      {h:'Aap Ko Kya Chahiye?', list:['Office / roz: medium sillage, 6–8 ghante longevity.','Mehfil / raat: strong sillage, 8–10 ghante longevity.','Garmi: halka sillage taake khushbu bojh na bane.']},
-      {h:'Dono Ka Tawazun', p:['Behtareen perfume woh hai jo mauqe ke mutabiq ho. Isi liye Gulava ke har scent ki detail mein longevity aur sillage dono diye gaye hain — taake aap andaze se nahi, samajh kar chunein.']}
-    ]
-  }
-];
-var blogGrid = document.getElementById('blogGrid');
-function renderBlog(cat){
-  blogGrid.innerHTML = ARTICLES.filter(function(a){ return cat === 'all' || a.cat === cat; }).map(function(a){
-    return '<button class="bcard" data-article="'+a.id+'" aria-label="'+a.title+'">'
-      + '<img src="'+a.img+'" alt="'+a.alt+'" loading="lazy">'
-      + '<span class="bcard-body"><span class="card-cat">'+a.cat+'</span>'
-      + '<h3>'+a.title+'</h3><p>'+a.excerpt+'</p>'
-      + '<span class="bcard-meta"><span>'+a.mins+'</span><b>Poora Article Parhein →</b></span>'
-      + '</span></button>';
-  }).join('');
-}
-renderBlog('all');
-document.querySelectorAll('#blogTabs .tab').forEach(function(t){
-  t.addEventListener('click', function(){
-    document.querySelectorAll('#blogTabs .tab').forEach(function(x){ x.classList.toggle('active', x === t); });
-    renderBlog(t.dataset.bcat);
-  });
-});
-function openArticle(id){
-  var a = ARTICLES.filter(function(x){ return x.id === id; })[0];
-  if(!a) return;
-  var img = document.getElementById('aImg');
-  img.src = a.img; img.alt = a.alt;
-  var html = '<div class="card-cat">'+a.cat+' · Gulava Blog</div>'
-    + '<h2>'+a.title+'</h2>'
-    + '<div class="article-meta">'+a.mins+' · Gulava, Lahore</div>'
-    + '<p class="lead">'+a.lead+'</p>';
-  a.sections.forEach(function(sec){
-    html += '<h3>'+sec.h+'</h3>';
-    if(sec.p) sec.p.forEach(function(par){ html += '<p>'+par+'</p>'; });
-    if(sec.list) html += '<ul>' + sec.list.map(function(li){ return '<li>'+li+'</li>'; }).join('') + '</ul>';
-  });
-  html += '<div class="wa-actions" style="margin-top:30px">'
-    + '<a class="btn wa" href="'+waLink(helpMessage())+'" target="_blank" rel="noopener noreferrer">Apna Scent Chunein — WhatsApp Par Poochhein</a>'
-    + '<button class="btn ghost" data-close type="button">Blog Par Wapas Jayein</button></div>';
-  document.getElementById('aBody').innerHTML = html;
-  openOverlay(document.getElementById('articleOverlay'));
-}
-document.addEventListener('click', function(e){
-  var b = e.target.closest('[data-article]');
-  if(b) openArticle(b.dataset.article);
-});
-
-
-renderCart();
-</script>
-</body>
-</html>
+const PRODUCTS=[{"id": "subah-darbar", "name": "Subah Darbar", "cat": "Men", "cats": ["men"], "badge": "Best Seller", "badgeGold": true, "inspired": "Office for Men inspired", "img": "assets/subah-darbar.webp", "alt": "Gulava Subah Darbar black and red perfume bottle", "desc": "Subah office jaate hue do spray, shaam tak saaf aur pur-aitmaad khushbu. Na zyada tez, na halki — bilkul wohi jo ek boss pehenta hai.", "top": "Bergamot, Ambroxan, Orris", "heart": "Jasmine, Amber, Ambergris", "base": "Musk, Patchouli, Woody Notes", "topFeel": "Pehla spray thanda aur saaf — khatti bergamot ki tazgi, bilkul fresh shirt wali feel.", "heartFeel": "Phir halki jasmine aur amber ki saaf khushbu aati hai — office ke liye perfect, kisi ko tang nahi karti.", "baseFeel": "Aakhir mein musk aur halki lakdi reh jati hai jo kapron par shaam tak saaf mehsoos hoti hai.", "long": "6–8 ghante", "sillage": "Medium", "best": "Office / Roz"}, {"id": "thanda-safar", "name": "Thanda Safar", "cat": "Men", "cats": ["men"], "badge": "Fresh & Bold", "badgeGold": false, "inspired": "Sauvage inspired", "img": "assets/thanda-safar.webp", "alt": "Gulava Thanda Safar clear faceted perfume bottle with geometric cap", "desc": "Thandi bergamot ki pehli lehar, phir kaali mirch aur lavender ka josh. Garmi mein bhi fresh, mehfil mein bhi numaya.", "top": "Bergamot, Black Pepper", "heart": "Lavender, Geranium, Sichuan Pepper", "base": "Ambroxan, Cedarwood, Labdanum", "topFeel": "Pehla spray tez aur thanda — bergamot ki tazgi ke saath kaali mirch ka halka jhatka.", "heartFeel": "Darmiyan mein lavender aur masalay ki garam khushbu khulti hai, jo isay bold aur mardana banati hai.", "baseFeel": "Aakhir mein ambroxan aur lakdi ki gehri khushbu reh jati hai — yehi is ki der tak rehne wali pehchan hai.", "long": "7–9 ghante", "sillage": "Strong", "best": "Din / Garmi"}, {"id": "taj-bagh", "name": "Taj Bagh", "cat": "Unisex", "cats": ["unisex", "men"], "badge": "Premium Pick", "badgeGold": true, "inspired": "Aventus VIP inspired", "img": "assets/taj-bagh.webp", "alt": "Gulava Taj Bagh deep red perfume bottle", "desc": "Ananas aur blackcurrant ki shahi mithaas, peeche halka dhuaan aur oakmoss. Jo ek dafa soonghe, dobara poochhe ga: ye kya lagaya hai?", "top": "Pineapple, Bergamot, Blackcurrant, Apple", "heart": "Rose, Birch, Patchouli, Jasmine", "base": "Oakmoss, Musk, Ambergris, Vanilla", "topFeel": "Pehla spray ananas ki meethi, ras bhari tazgi — foran tawajjo kheenchti hai.", "heartFeel": "Phir gulab aur halke dhuaan-daar birch ki shahi khushbu aati hai, jaise kisi mehngi mehfil ki hawa.", "baseFeel": "Aakhir mein oakmoss, musk aur halki vanilla reh jati hai — naram, shahi aur der tak yaad rehne wali.", "long": "8–10 ghante", "sillage": "Strong", "best": "Mehfil / Raat"}, {"id": "darbar", "name": "Darbar Noir", "cat": "Men", "cats": ["men"], "badge": "", "badgeGold": false, "inspired": "Aventus Absolute inspired", "img": "assets/darbar.webp", "alt": "Gulava Darbar Noir matte black cube perfume bottle", "desc": "Aventus ka gehra, raat wala roop — masalay, ananas aur garam amber. Pur-waqar aur der tak rehne wali khushbu.", "top": "Bergamot, Blackcurrant, Ginger", "heart": "Pineapple, Cinnamon, Cardamom", "base": "Amber, Musk, Vetiver", "topFeel": "Pehla spray bergamot aur adrak ki tez tazgi — foran jaan daar shuruaat.", "heartFeel": "Phir ananas ke saath daar-cheeni aur ilaichi ki garam mithaas khulti hai.", "baseFeel": "Aakhir mein amber aur musk ki gehri garmi reh jati hai, kapron par der tak.", "long": "8–10 ghante", "sillage": "Strong", "best": "Raat / Mehfil"}, {"id": "gulraani", "name": "Gul-e-Raani", "cat": "Women", "cats": ["women"], "badge": "Naya", "badgeGold": false, "inspired": "Baccarat Rouge 540 inspired", "img": "assets/gulraani.webp", "alt": "Gulava Gul-e-Raani deep red perfume bottle with oval black cap", "desc": "Kesar aur gulab ki shahi mithaas, peeche garam amber. Woh khushbu jo kamre mein aap se pehle daakhil hoti hai.", "top": "Saffron, Jasmine", "heart": "Rose, Amberwood, Ambergris", "base": "Amber, Musk, Cedarwood, Fir Resin", "topFeel": "Pehla spray kesar ki garam, shahi mithaas — jaise meethi hawa ka jhonka.", "heartFeel": "Phir gulab aur amber ki gehri, meethi khushbu khulti hai jo kamre bhar mein phail jati hai.", "baseFeel": "Aakhir mein garam amber aur musk reh jata hai, kapron aur baalon par agle din tak mehsoos hota hai.", "long": "8–10 ghante", "sillage": "Strong", "best": "Raat / Khaas mauqa"}, {"id": "chandni", "name": "Chandni", "cat": "Women", "cats": ["women", "unisex"], "badge": "", "badgeGold": false, "inspired": "Mega Mare inspired", "img": "assets/chandni.webp", "alt": "Gulava Chandni purple perfume bottle with woven gold cap", "desc": "Samandar ki thandi hawa jaisi khushbu — namkeen, saaf aur pur-aitmaad. Garmi ke dinon ke liye behtareen.", "top": "Bergamot, Lemon", "heart": "Seaweed, Marine Notes, Hedione", "base": "Musk, Ambroxan, Cedarwood", "topFeel": "Pehla spray nimbu aur bergamot ki roshan tazgi — bilkul subah ki hawa jaisi.", "heartFeel": "Phir samandari hawa jaisi namkeen, saaf khushbu aati hai jo din bhar fresh rakhti hai.", "baseFeel": "Aakhir mein musk aur ambroxan ki naram safai reh jati hai, kapron par halki si.", "long": "7–9 ghante", "sillage": "Strong", "best": "Din / Garmi"}, {"id": "shahi", "name": "Shahi Bagh", "cat": "Unisex", "cats": ["unisex"], "badge": "", "badgeGold": false, "inspired": "Fruity Oud inspired", "img": "assets/shahi.webp", "alt": "Gulava Shahi Bagh amber perfume bottle with ornate gold ball cap", "desc": "Meethay phalon ki mithaas ke peeche gehri oud lakdi. Shahi, garam aur mehfil wali khushbu.", "top": "Fruity Notes, Saffron", "heart": "Rose, Oud", "base": "Amber, Musk, Vanilla", "topFeel": "Pehla spray meethay phalon aur kesar ki shahi mithaas deta hai.", "heartFeel": "Phir gulab ke saath oud ki gehri lakdi khulti hai — yehi is flavour ki jaan hai.", "baseFeel": "Aakhir mein amber, musk aur vanilla ki garam mithaas der tak rehti hai.", "long": "8–10 ghante", "sillage": "Strong", "best": "Mehfil / Raat"}, {"id": "neela", "name": "Neela Safar", "cat": "Men", "cats": ["men", "unisex"], "badge": "", "badgeGold": false, "inspired": "Blue Oud inspired", "img": "assets/neela.webp", "alt": "Gulava Neela Safar deep blue perfume bottle", "desc": "Thandi neeli tazgi ke peeche gehri oud. Saaf shuruaat, shahi anjaam — din se raat tak chalti hai.", "top": "Bergamot, Mint, Grapefruit", "heart": "Lavender, Oud, Spices", "base": "Amber, Musk, Cedarwood", "topFeel": "Pehla spray thanda aur fresh — bergamot aur pudinay ki tazgi.", "heartFeel": "Phir lavender ke saath halki oud aur masala khulta hai, khushbu gehri ho jati hai.", "baseFeel": "Aakhir mein amber aur lakdi ki garam khushbu reh jati hai.", "long": "7–9 ghante", "sillage": "Medium", "best": "Roz / Shaam"}, {"id": "mehfil", "name": "Mehfil", "cat": "Unisex", "cats": ["unisex"], "badge": "", "badgeGold": false, "inspired": "Ganymede inspired", "img": "assets/mehfil.webp", "alt": "Gulava Mehfil amber perfume bottle with wide cap", "desc": "Halki chamray jaisi narmi, kesar aur saaf mineral tazgi. Alag, modern aur pur-sukoon khushbu.", "top": "Saffron, Mandarin", "heart": "Violet Leaf, Suede", "base": "Akigalawood, Musk", "topFeel": "Pehla spray kesar aur narangi ki naram, roshan tazgi deta hai.", "heartFeel": "Phir halki suede jaisi narmi aur saaf phoolon ki khushbu aati hai.", "baseFeel": "Aakhir mein lakdi aur musk ki saaf, modern khushbu der tak rehti hai.", "long": "7–9 ghante", "sillage": "Medium", "best": "Roz / Office"}, {"id": "qahwa-raat", "name": "Qahwa Raat", "cat": "Unisex", "cats": ["unisex"], "badge": "", "badgeGold": false, "inspired": "Romantic Coffee inspired", "img": "assets/qahwa-raat.webp", "alt": "Gulava Qahwa Raat black faceted perfume bottle", "desc": "Garam coffee, meethi vanilla aur halka masala — sardiyon ki raat aur qareebi mehfil ke liye.", "top": "Coffee, Cardamom", "heart": "Rose, Vanilla, Cinnamon", "base": "Amber, Musk, Tonka Bean", "topFeel": "Pehla spray garam coffee aur ilaichi ki khushbu — foran pur-sukoon ehsaas.", "heartFeel": "Phir gulab, vanilla aur daar-cheeni ki meethi garmi khulti hai.", "baseFeel": "Aakhir mein amber aur tonka ki naram mithaas kapron par der tak rehti hai.", "long": "7–9 ghante", "sillage": "Medium", "best": "Raat / Sardiyan"}, {"id": "chamra-darbar", "name": "Chamra Darbar", "cat": "Unisex", "cats": ["unisex", "men"], "badge": "", "badgeGold": false, "inspired": "Tuscan Leather inspired", "img": "assets/chamra-darbar.webp", "alt": "Gulava Chamra Darbar black and red perfume bottle", "desc": "Gehra chamra, raspberry ki halki mithaas aur kesar. Mazboot, pur-waqar aur yaad rehne wali khushbu.", "top": "Raspberry, Saffron, Thyme", "heart": "Leather, Jasmine", "base": "Amber, Woody Notes", "topFeel": "Pehla spray raspberry aur kesar ki tez, meethi shuruaat deta hai.", "heartFeel": "Phir asal chamray ki gehri khushbu khulti hai — yehi is ki pehchan hai.", "baseFeel": "Aakhir mein amber aur lakdi ki garam khushbu der tak rehti hai.", "long": "8–10 ghante", "sillage": "Strong", "best": "Raat / Mehfil"}, {"id": "raat-lahub", "name": "Raat Lahub", "cat": "Unisex", "cats": ["unisex"], "badge": "", "badgeGold": false, "inspired": "Hersh Lahub inspired", "img": "assets/raat-lahub.webp", "alt": "Gulava Raat Lahub black perfume bottle with round ball cap", "desc": "Gehri raat wali garam khushbu — amber, masala aur musk. Sardiyon aur khaas mauqon ke liye.", "top": "Spices, Bergamot", "heart": "Amber, Rose", "base": "Musk, Oud, Vanilla", "topFeel": "Pehla spray garam masalay ki tez khushbu deta hai.", "heartFeel": "Phir amber aur gulab ki gehri mithaas khulti hai.", "baseFeel": "Aakhir mein musk, oud aur vanilla ki garam khushbu der tak rehti hai.", "long": "8–10 ghante", "sillage": "Strong", "best": "Raat / Sardiyan"}, {"id": "chaandi-raat", "name": "Chaandi Raat", "cat": "Men", "cats": ["men"], "badge": "", "badgeGold": false, "inspired": "Thandi chaandi jaisi fresh khushbu", "img": "assets/chaandi-raat.webp", "alt": "Gulava Chaandi Raat black perfume bottle with silver neck", "desc": "Kaali bottle, chaandi jaisi thandi tazgi. Saaf, modern aur roz-marra ke liye pur-aitmaad khushbu.", "top": "Bergamot, Mint, Lemon", "heart": "Lavender, Geranium", "base": "Musk, Cedarwood, Amber", "topFeel": "Pehla spray thanda aur saaf — bergamot aur pudinay ki tazgi.", "heartFeel": "Phir lavender ki pur-sukoon khushbu aati hai, na tez na halki.", "baseFeel": "Aakhir mein musk aur lakdi ki saaf khushbu kapron par rehti hai.", "long": "6–8 ghante", "sillage": "Medium", "best": "Roz / Office"}],FAQS=[["Kya ye original designer perfume hai?", "Nahi — Gulava inspired perfumes hain. Khushbu ka profile mashhoor designer scents se inspired hai, lekin bottle, naam aur blend humara apna hai. Isi liye qeemat Rs. 2,499 se shuru hai, Rs. 40,000 nahi."], ["50ml aur 100ml mein kya farq hai?", "Khushbu aur strength bilkul ek jaisi hai, sirf size ka farq hai. 50ml Rs. 2,499 ki hai, 100ml Rs. 4,500 ki — roz istemal karne walon ke liye 100ml zyada value deti hai aur shipping bhi free ho jati hai."], ["Longevity kitni hai?", "Har scent 6 se 12 ghante tak rehta hai, skin aur mausam par depend karta hai. Kapron par khushbu aur zyada dair rehti hai. Har product ki tafseel mein us scent ki longevity likhi hai."], ["Free tester ka kya matlab hai?", "Har order ke saath usi scent ka 2ml tester free milta hai. Pehle tester spray karein — agar pasand na aaye to sealed bottle wapas kar dein. Bottle kholne ki zaroorat hi nahi."], ["Payment kaise karni hai?", "Cash on Delivery. Advance koi nahi. Parcel milne par rider ko payment karein."], ["Delivery charges kitne hain?", "Rs. 3,000 se upar ke order par shipping bilkul free hai — ek 100ml bottle ya do 50ml bottles par free ho jati hai. Us se kam par Rs. 250 delivery charge hai."], ["Delivery kitne din mein milti hai?", "Lahore mein aam tor par 1–2 din, baqi shehron mein 2–4 din. Order WhatsApp par confirm hote hi parcel dispatch kar diya jata hai."], ["Agar bottle tooti hui mile to?", "Parcel kholte hue video bana lein aur WhatsApp par bhej dein — tooti ya leak bottle free replace ho gi."]],ARTICLES=[{"id": "perfume-lasting-tips", "cat": "Lasting Tips", "title": "Perfume Lasting Tips: Khushbu Der Tak Kaise Rakhein?", "excerpt": "Sahi jagah spray, moisturizer ka raaz, aur woh ghaltiyan jo khushbu ko jaldi khatam kar deti hain — 6 se 10 ghante lasting ke asaan tareeqay.", "img": "assets/subah-darbar.webp", "alt": "Gulava Subah Darbar perfume bottle", "mins": "4 min read", "lead": "Aksar log kehte hain perfume acha hai magar lasting kam hai. Sach ye hai ke lasting ka aadha raaz perfume mein hai aur aadha lagane ke tareeqay mein. Ye tips apnayein, wahi bottle aap ko pehle se zyada der tak khushbu de gi.", "sections": [{"h": "1. Pulse Points Par Spray Karein", "p": ["Gardan ke dono taraf, kalaiyon par aur kaanon ke peeche — ye woh jaghein hain jahan jism ki garmi khushbu ko aahista aahista hawa mein phailati hai. Kapron par halka spray lasting ko aur barha deta hai, khaas tor par base notes kapron par der tak rehte hain."]}, {"h": "2. Moisturizer Pehle, Perfume Baad Mein", "p": ["Khushk jild khushbu ko jaldi soak kar leti hai. Spray se pehle bina khushbu wala moisturizer ya halki si vaseline pulse points par lagayein — khushbu jild par zyada der tikti hai."]}, {"h": "3. Kalaiyan Ragrein Mat", "list": ["Spray ke baad kalaiyan aapas mein ragarne se top notes toot jate hain aur khushbu jaldi halki par jati hai.", "Bas spray karein aur khushk honay dein — yehi sab se bari ghalti hai jo log roz karte hain."]}, {"h": "4. Sahi Waqt Aur Sahi Miqdaar", "p": ["Nahaane ke baad garam jild par spray sab se behtar kaam karta hai. Roz ke istemal ke liye 3 se 5 spray kaafi hain; mehfil ke liye 5 se 7. Zyada spray lasting nahi barhata, sirf tez kar deta hai."]}, {"h": "5. Bottle Ko Sahi Jagah Rakhein", "p": ["Dhoop aur garmi perfume ki sab se bari dushman hain. Bottle ko thandi, andheri jagah — almari ya drawer mein rakhein, bathroom ki nami se door. Is se khushbu saalon tak asal rehti hai."]}]}, {"id": "perfume-notes-guide", "cat": "Notes Guide", "title": "Perfume Notes Guide: Top, Heart Aur Base Notes Kya Hote Hain?", "excerpt": "Har perfume teen hison mein khulta hai. Notes samajh lein to bottle khareedne se pehle hi pata chal jaye ga ke khushbu aap ke liye hai ya nahi.", "img": "assets/gulraani.webp", "alt": "Gulava Gul-e-Raani deep red perfume bottle", "mins": "5 min read", "lead": "Jab aap perfume spray karte hain to pehli khushbu aur do ghante baad ki khushbu ek jaisi nahi hoti. Yehi safar teen hison mein hota hai — top, heart aur base notes. Inhein samajhna sahi scent chunne ki pehli seedhi hai.", "sections": [{"h": "Top Notes: Pehli Pehchan (15–30 Minute)", "p": ["Ye woh khushbu hai jo spray karte hi aati hai — aam tor par bergamot, nimbu, ananas jaisi taaza aur halki cheezein. Top notes tawajjo kheenchti hain magar sab se pehle khatam bhi ho jati hain, is liye sirf pehle spray par faisla na karein."]}, {"h": "Heart Notes: Asal Kirdaar (2–4 Ghante)", "p": ["Top ke baad heart notes khulti hain — gulab, jasmine, lavender, masalay. Ye perfume ka asal dil hai aur yehi tay karta hai ke khushbu phoolon wali hai, meethi hai ya masalay-daar."]}, {"h": "Base Notes: Der Tak Rehne Wali Khushbu", "list": ["Musk, amber, oud, vanilla, lakdi — ye sab se gehri aur der tak rehne wali notes hain.", "Kapron par agle din jo halki khushbu reh jati hai, woh base notes hi hoti hain.", "Lasting zyada chahiye to base notes mein amber, musk ya oud wala scent chunein."]}, {"h": "Notes Parh Kar Scent Kaise Chunein?", "p": ["Taazgi chahiye to citrus top notes dekhein, shahi aur meethi khushbu ke liye kesar, gulab aur amber, aur gehra mardana andaaz chahiye to lakdi, chamra aur oud. Gulava ke har scent ki detail mein teeno notes likhe hain taake aap soonghne se pehle samajh sakein."]}]}, {"id": "men-perfume-guide", "cat": "Men Guide", "title": "Men Perfume Guide: Office, Mehfil Aur Roz Ke Liye Sahi Scent", "excerpt": "Office ke liye saaf aur halki, mehfil ke liye bold aur gehri — mardon ke liye har mauqe ka sahi perfume chunne ki mukammal guide.", "img": "assets/thanda-safar.webp", "alt": "Gulava Thanda Safar perfume bottle", "mins": "4 min read", "lead": "Ek hi perfume har jagah nahi chalta. Office mein jo khushbu professional lagti hai, wohi raat ki mehfil mein halki par sakti hai. Mauqe ke hisaab se scent chunna hi asal style hai.", "sections": [{"h": "Office Ke Liye: Saaf Aur Pur-Aitmaad", "p": ["Office mein halki, saaf khushbu behtareen hai — bergamot, musk aur halki lakdi wale scents. Subah Darbar jaisa scent subah spray karein to shaam tak saaf mehsoos hota hai, baghair kisi ko tang kiye."]}, {"h": "Mehfil Aur Raat Ke Liye: Bold Aur Gehra", "p": ["Raat ko amber, oud, chamra aur masalay wale scents numaya hote hain. Taj Bagh ya Darbar Noir jaisi khushbu kamre mein aap ki pehchan ban jati hai aur der tak rehti hai."]}, {"h": "Garmi Mein Fresh, Sardi Mein Garam", "list": ["Garmi: citrus aur aquatic notes — Thanda Safar, Chandni jaisi taazgi.", "Sardi: garam aur meethi notes — amber, vanilla, oud.", "Barish ke mausam mein halki masalay-daar khushbu khoob chalti hai."]}, {"h": "Kitne Spray Kaafi Hain?", "p": ["Office ke liye 3 spray, mehfil ke liye 5. Yaad rakhein, maqsad ye hai ke qareeb aane par khushbu mehsoos ho — poora kamra bharna zaroori nahi."]}]}, {"id": "women-perfume-guide", "cat": "Women Guide", "title": "Women Perfume Guide: Phool, Mithaas Ya Taazgi — Aap Ke Liye Kya Sahi Hai?", "excerpt": "Gulab aur kesar ki shahi mithaas se lekar samandari taazgi tak — khawateen ke liye scent chunne ki asaan aur mukammal guide.", "img": "assets/chandni.webp", "alt": "Gulava Chandni purple perfume bottle", "mins": "4 min read", "lead": "Har khushbu har shakhsiyat par alag lagti hai. Kuch khawateen ko phoolon ki narmi pasand hai, kuch ko meethi shahi khushbu, aur kuch ko saaf taazgi. Apna andaaz pehchanein, scent khud mil jaye ga.", "sections": [{"h": "Shahi Aur Meethi Khushbu Pasand Hai?", "p": ["Kesar, gulab aur amber wale scents raat aur khaas mauqon ke liye behtareen hain. Gul-e-Raani jaisi khushbu kamre mein aap se pehle daakhil hoti hai aur kapron par agle din tak rehti hai."]}, {"h": "Roz Ke Liye Halki Aur Saaf", "p": ["Din bhar ke istemal ke liye citrus, marine aur halke phoolon wale scents sahi rehte hain. Chandni jaisi samandari taazgi garmi mein bhi fresh rakhti hai aur office ya university ke liye perfect hai."]}, {"h": "Baalon Aur Kapron Par Khushbu", "list": ["Baalon par seedha spray na karein, alcohol baalon ko khushk karta hai — brush par spray karke baalon mein pherein.", "Dupatte aur kapron par halka spray lasting ko dugna kar deta hai.", "Kalai aur gardan ke saath kohni ke andar wali jagah bhi achi pulse point hai."]}, {"h": "Tester Se Pehle Check Karein", "p": ["Har jild par khushbu thodi alag khulti hai. Isi liye Gulava har order ke saath free 2ml tester deta hai — pehle tester spray karein, pasand aaye to sealed bottle kholein."]}]}, {"id": "season-perfume-guide", "cat": "Season Guide", "title": "Season Guide: Garmi Mein Kaun Sa Perfume, Sardi Mein Kaun Sa?", "excerpt": "Pakistan ki garmi mein tez khushbu bojh ban jati hai aur sardi mein halki khushbu ghayab. Har season ke liye sahi notes ki guide.", "img": "assets/taj-bagh.webp", "alt": "Gulava Taj Bagh deep red perfume bottle", "mins": "4 min read", "lead": "Mausam khushbu ka andaaz badal deta hai. Garmi mein jild garam hoti hai to perfume tez phailta hai; sardi mein wahi khushbu dab jati hai. Season ke hisaab se scent badalna samajhdari hai.", "sections": [{"h": "Garmi (May–September): Taaza Aur Halka", "p": ["Bergamot, nimbu, marine aur halke phoolon wale scents garmi mein behtareen chalte hain. Thanda Safar aur Chandni jaisi khushbu paseene ke saath bhi saaf rehti hai. Tez meethi khushbu garmi mein bhaari lag sakti hai, miqdaar kam rakhein."]}, {"h": "Sardi (November–February): Garam Aur Gehra", "p": ["Sardi mein amber, oud, vanilla, kesar aur masalay wale scents khoob khilte hain. Gul-e-Raani, Darbar Noir aur Qahwa Raat jaisi garam khushbu coat aur sweater par der tak rehti hai."]}, {"h": "Bahaar Aur Khizaan: Darmiyana Rasta", "list": ["Phoolon wale aur halke meethay scents in mausamon ke liye perfect hain.", "Din mein fresh, raat ko thoda gehra scent — dono chal sakte hain.", "Unisex scents jaise Shahi Bagh har season mein asaani se chalte hain."]}, {"h": "Ek Bottle Ya Do?", "p": ["Agar budget ijazat de to ek fresh scent garmi ke liye aur ek garam scent sardi ke liye rakhein. 50ml ki do bottles saal bhar ke liye kaafi hoti hain aur har mausam mein aap ki khushbu sahi rehti hai."]}]}, {"id": "longevity-sillage-guide", "cat": "Notes Guide", "title": "Longevity Aur Sillage: Perfume Ki Lasting Aur Phailao Mein Kya Farq Hai?", "excerpt": "Kuch perfumes der tak rehte hain magar qareeb se mehsoos hote hain, kuch kamre bhar mein phailte hain. Dono ka farq samjhein, sahi scent chunein.", "img": "assets/shahi-scene.webp", "alt": "Gulava Shahi Bagh bottle among deep red roses", "mins": "3 min read", "lead": "Perfume ki duniya mein do lafz sab se zyada sunne ko milte hain — longevity aur sillage. Dono alag cheezein hain, aur inhein samajhne se aap ki khareed kabhi ghalat nahi hogi.", "sections": [{"h": "Longevity: Khushbu Kitni Der Rehti Hai?", "p": ["Longevity ka matlab hai spray ke baad khushbu kitne ghante mehsoos hoti hai. Halke citrus scents aam tor par 4–6 ghante, jabke amber, oud aur musk wale scents 8–10 ghante tak rehte hain. Gulava ke har scent par longevity likhi hai."]}, {"h": "Sillage: Khushbu Kitni Door Tak Phailti Hai?", "p": ["Sillage woh khushbu ka nishaan hai jo aap ke guzarne ke baad hawa mein reh jata hai. Strong sillage mehfil mein numaya karta hai, magar office mein medium sillage zyada munasib hai."]}, {"h": "Aap Ko Kya Chahiye?", "list": ["Office / roz: medium sillage, 6–8 ghante longevity.", "Mehfil / raat: strong sillage, 8–10 ghante longevity.", "Garmi: halka sillage taake khushbu bojh na bane."]}, {"h": "Dono Ka Tawazun", "p": ["Behtareen perfume woh hai jo mauqe ke mutabiq ho. Isi liye Gulava ke har scent ki detail mein longevity aur sillage dono diye gaye hain — taake aap andaze se nahi, samajh kar chunein."]}]}];
+const PRICES={'50ml':2499,'100ml':4500},WA='923214650552';
+const fmt=n=>'Rs. '+n.toLocaleString('en-PK');
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('strip').innerHTML=(PRODUCTS.map(p=>'<span>'+esc(p.name)+'</span>').join('')).repeat(2);
+const cats=[['all','Sab'],['men','Men'],['women','Women'],['unisex','Unisex']];
+let filter='all';const sizeSel={};PRODUCTS.forEach(p=>sizeSel[p.id]='50ml');
+const filtersEl=document.getElementById('filters');
+filtersEl.innerHTML=cats.map(c=>'<button class="chip'+(c[0]==='all'?' on':'')+'" data-f="'+c[0]+'">'+c[1]+'</button>').join('');
+filtersEl.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filter=b.dataset.f;
+ filtersEl.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));renderGrid();});
+function cardHTML(p){const sz=sizeSel[p.id];
+ return '<article class="card" data-id="'+p.id+'" tabindex="0" aria-label="'+esc(p.name)+' tafseel kholain">'
+ +(p.badge?'<span class="badge'+(p.badgeGold?' gold':'')+'">'+esc(p.badge)+'</span>':'')
+ +'<div class="ph"><span class="shine"></span><img src="'+p.img+'" alt="'+esc(p.alt)+'" loading="lazy"></div>'
+ +'<div class="bd"><span class="cat">'+esc(p.cat)+' &middot; '+esc(p.long||'')+'</span><h3>'+esc(p.name)+'</h3>'
+ +'<div class="insp">'+esc(p.inspired)+'</div><p class="meta">'+esc(p.best||'')+' &middot; Sillage: '+esc(p.sillage||'')+'</p>'
+ +'<div class="sizes">'+['50ml','100ml'].map(s=>'<button class="size'+(sz===s?' on':'')+'" data-size="'+s+'" data-pid="'+p.id+'" aria-label="'+p.name+' '+s+'">'+s+' &middot; '+fmt(PRICES[s])+'</button>').join('')+'</div>'
+ +'<div class="price">'+fmt(PRICES[sz])+' <small>'+sz+' &middot; free 2ml tester</small></div>'
+ +'<div class="row"><button class="add" data-add="'+p.id+'">Bag Mein Dalain</button>'
+ +'<a class="wa-mini" target="_blank" rel="noopener" aria-label="WhatsApp par '+esc(p.name)+' order karain" href="https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, mujhe Gulava '+p.name+' '+sz+' ('+fmt(PRICES[sz])+') order karna hai.')+'">WA</a></div>'
+ +'</div></article>';}
+function renderGrid(){const list=PRODUCTS.filter(p=>filter==='all'||(p.cats||[]).includes(filter));
+ document.getElementById('grid').innerHTML=list.map(cardHTML).join('');}
+renderGrid();
+let bag=[];
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600);}
+function renderBag(){const n=bag.reduce((a,i)=>a+i.qty,0),total=bag.reduce((a,i)=>a+PRICES[i.size]*i.qty,0);
+ document.getElementById('bagCount').textContent=n;
+ document.getElementById('bagItems').innerHTML=bag.length?bag.map((i,idx)=>{const p=PRODUCTS.find(x=>x.id===i.id);
+  return '<div class="bag-item"><img src="'+p.img+'" alt="'+esc(p.name)+'"><div class="nm"><b>'+esc(p.name)+'</b><span>'+i.size+' &middot; '+fmt(PRICES[i.size])+'</span></div>'
+  +'<div class="qty"><button data-q="-1" data-i="'+idx+'" aria-label="Kam karain">−</button><span>'+i.qty+'</span><button data-q="1" data-i="'+idx+'" aria-label="Barhain">+</button></div></div>';}).join('')
+  :'<div class="empty">Bag khaali hai.<br>Collection se apni khushbu chunein.</div>';
+ document.getElementById('bagTotal').textContent=bag.length?'Total: '+fmt(total)+' (COD)':'';
+ const lines=bag.map(i=>{const p=PRODUCTS.find(x=>x.id===i.id);return '• '+p.name+' '+i.size+' x'+i.qty+' — '+fmt(PRICES[i.size]*i.qty);});
+ document.getElementById('bagWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, mujhe Gulava order karna hai:\n'+lines.join('\n')+'\nTotal: '+fmt(total)+'\nFree 2ml tester ke saath, Cash on Delivery.');}
+renderBag();
+function addToBag(id){const size=sizeSel[id];const ex=bag.find(i=>i.id===id&&i.size===size);
+ if(ex)ex.qty++;else bag.push({id,size,qty:1});renderBag();
+ const p=PRODUCTS.find(x=>x.id===id);toast(p.name+' '+size+' bag mein dal gaya');}
+document.getElementById('grid').addEventListener('click',e=>{
+ const sz=e.target.closest('[data-size]');if(sz){sizeSel[sz.dataset.pid]=sz.dataset.size;renderGrid();return;}
+ const add=e.target.closest('[data-add]');if(add){addToBag(add.dataset.add);add.classList.add('added');add.textContent='Dal Gaya ✓';setTimeout(renderGrid,900);return;}
+ if(e.target.closest('a'))return;
+ const card=e.target.closest('.card');if(card)openModal(card.dataset.id);});
+document.getElementById('grid').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('.card');if(c)openModal(c.dataset.id);}});
+document.getElementById('bagItems').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;
+ const i=bag[+b.dataset.i];i.qty+=+b.dataset.q;if(i.qty<1)bag.splice(+b.dataset.i,1);renderBag();});
+const drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim');
+function setBag(open){drawer.classList.toggle('on',open);scrim.classList.toggle('on',open);}
+document.getElementById('openBag').onclick=()=>setBag(true);
+document.getElementById('closeBag').onclick=()=>setBag(false);
+scrim.onclick=()=>setBag(false);
+function openModal(id){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;const sz=sizeSel[id];
+ document.getElementById('modalBody').innerHTML='<img src="'+p.img+'" alt="'+esc(p.alt)+'"><div class="modal-txt">'
+ +'<span class="cat" style="color:var(--gold);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase">'+esc(p.cat)+'</span>'
+ +'<h3>'+esc(p.name)+'</h3><div class="insp">'+esc(p.inspired)+'</div><p>'+esc(p.desc)+'</p>'
+ +'<div class="note-line"><b>Top Notes</b>'+esc(p.top)+' — '+esc(p.topFeel)+'</div>'
+ +'<div class="note-line"><b>Heart Notes</b>'+esc(p.heart)+' — '+esc(p.heartFeel)+'</div>'
+ +'<div class="note-line"><b>Base Notes</b>'+esc(p.base)+' — '+esc(p.baseFeel)+'</div>'
+ +'<div class="note-line"><b>Longevity / Sillage / Best</b>'+esc(p.long)+' &middot; '+esc(p.sillage)+' &middot; '+esc(p.best)+'</div>'
+ +'<div class="sizes" style="margin-top:18px">'+['50ml','100ml'].map(s=>'<button class="size'+(sz===s?' on':'')+'" data-msize="'+s+'" data-pid="'+p.id+'">'+s+' &middot; '+fmt(PRICES[s])+'</button>').join('')+'</div>'
+ +'<div class="row" style="display:flex;gap:10px;margin-top:16px"><button class="add" data-madd="'+p.id+'" style="min-height:50px">Bag Mein Dalain — '+fmt(PRICES[sz])+'</button>'
+ +'<a class="wa-mini" style="width:64px" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, mujhe Gulava '+p.name+' '+sz+' ('+fmt(PRICES[sz])+') order karna hai.')+'">WA</a></div>'
+ +'<p style="margin-top:14px;font-size:.88rem">Free 2ml tester &middot; Cash on Delivery</p></div>';
+ document.getElementById('modal').classList.add('on');}
+document.getElementById('modalBody').addEventListener('click',e=>{
+ const sz=e.target.closest('[data-msize]');if(sz){sizeSel[sz.dataset.pid]=sz.dataset.msize;renderGrid();openModal(sz.dataset.pid);return;}
+ const add=e.target.closest('[data-madd]');if(add){addToBag(add.dataset.madd);document.getElementById('modal').classList.remove('on');setBag(true);}});
+document.getElementById('closeModal').onclick=()=>document.getElementById('modal').classList.remove('on');
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')e.target.classList.remove('on');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('modal').classList.remove('on');setBag(false);}});
+const VIDS=[['Darbar Noir','assets/video-darbar.mp4','assets/poster-darbar.jpg'],['Gul-e-Raani','assets/video-gulraani.mp4','assets/poster-gulraani.jpg'],['Mehfil','assets/video-mehfil.mp4','assets/poster-mehfil.jpg'],['Shahi Bagh','assets/video-shahi.mp4','assets/poster-shahi.jpg']];
+document.getElementById('vidGrid').innerHTML=VIDS.map(v=>'<div class="vid"><video controls preload="none" poster="'+v[2]+'" playsinline><source src="'+v[1]+'" type="video/mp4"></video><p>'+v[0]+'</p></div>').join('');
+document.getElementById('faqList').innerHTML=FAQS.map(f=>'<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>').join('');
+document.getElementById('blogGrid').innerHTML=ARTICLES.map((a,i)=>'<button class="post" data-art="'+i+'"><span class="cat">'+esc(a.cat||a.category||'Guide')+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.excerpt||a.desc||'')+'</p></button>').join('');
+document.getElementById('blogGrid').addEventListener('click',e=>{const b=e.target.closest('[data-art]');if(!b)return;const a=ARTICLES[+b.dataset.art];
+ const secs=(a.sections||[]).map(x=>'<h3 style="text-transform:none;letter-spacing:.03em;font-size:1.35rem;margin:20px 0 8px;color:var(--gold2)">'+esc(x.h)+'</h3>'+(x.p||[]).map(t=>'<p>'+esc(t)+'</p>').join('')).join('');
+ document.getElementById('modalBody').innerHTML='<div class="modal-txt" style="grid-column:1/-1"><span class="cat" style="color:var(--gold);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase">'+esc(a.cat||'Guide')+' &middot; '+esc(a.mins||'')+'</span><h3 style="text-transform:none;letter-spacing:.03em">'+esc(a.title)+'</h3><p>'+esc(a.lead||a.excerpt||'')+'</p>'+secs+'</div>';
+ document.getElementById('modal').classList.add('on');});
+</script></body></html>
